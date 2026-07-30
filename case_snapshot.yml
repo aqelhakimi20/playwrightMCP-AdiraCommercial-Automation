@@ -1,0 +1,1074 @@
+- generic [active] [ref=f61e1]:
+  - generic [ref=f61e2]:
+    - text: "[2026-07-28T15:30:17.839496+08:00] SYSTEM DEBUG: (oci8): insert into LENS_LOGURL (USERID,URL,REMOTE_IP, SESSION_ID,CREATED_DATE,SERVER_IP) values (:0,:1,:2,:3,TO_DATE('2026-07-28 15:30:17','RRRR-MM-DD, HH24:MI:SS'),:4) [ (0=>'10047641') (1=>'/los/z/Cases/details.php?cid=8042') (2=>'127.0.0.6') (3=>'kvjv89tiivkig4hs5nd49vqpmd0.83646300 1785223817') (4=>'borneo-dev-apps-ocp.adira.co.id') ] (0.0028)"
+    - generic [ref=f61e3] [cursor=pointer]: Show Details
+    - separator [ref=f61e4]
+  - generic [ref=f61e5]:
+    - text: "[2026-07-28T15:30:17.840102+08:00] SYSTEM DEBUG: (oci8): begin SESSIONS.set_userid(:0); end; [ (0=>'10047641') ] (0.0004)"
+    - generic [ref=f61e6] [cursor=pointer]: Show Details
+    - separator [ref=f61e7]
+  - generic [ref=f61e8]:
+    - text: "[2026-07-28T15:30:17.844519+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.0006)"
+    - generic [ref=f61e9] [cursor=pointer]: Show Details
+    - separator [ref=f61e10]
+  - generic [ref=f61e11]:
+    - text: "[2026-07-28T15:30:17.846380+08:00] SYSTEM DEBUG: (oci8): select dom_name, dom_title, dom_color, dom_icon, DOM_CAT from kbdomain where dom_visible='Y' order by dom_order (0.0006)"
+    - generic [ref=f61e12] [cursor=pointer]: Show Details
+    - separator [ref=f61e13]
+  - generic [ref=f61e14]:
+    - text: "[2026-07-28T15:30:17.848252+08:00] SYSTEM DEBUG: (oci8): select * from kbsubdomain where SDOM_VISIBLE='Y' order by SDOM_DOM_NAME, SDOM_ORDER (0.001)"
+    - generic [ref=f61e15] [cursor=pointer]: Show Details
+    - separator [ref=f61e16]
+  - generic [ref=f61e17]: "(COMP)UIComp in /app/www/html/los/component/UIComp/src/UIComp.php on line 630 says:'Resource include error for jphplensDate of type js: Resource not found!'"
+  - generic [ref=f61e18]:
+    - text: "[2026-07-28T15:30:17.851193+08:00] SYSTEM DEBUG: (oci8): SELECT LANG_CODE, LANG_NAME FROM KBLANG WHERE LANG_ACTIVE='Y' ORDER BY LANG_NAME (0.0009)"
+    - generic [ref=f61e19] [cursor=pointer]: Show Details
+    - separator [ref=f61e20]
+  - generic [ref=f61e21]:
+    - text: "[2026-07-28T15:30:17.860982+08:00] SYSTEM DEBUG: (oci8): select sso_client_key, sso_client_value from kbsso_client_config where sso_client_env = :0 [ (0=>'DEV') ] (0.001)"
+    - generic [ref=f61e22] [cursor=pointer]: Show Details
+    - separator [ref=f61e23]
+  - banner [ref=f61e24]:
+    - generic [ref=f61e25]:
+      - generic [ref=f61e27]:
+        - link "Borneo LOS" [ref=f61e28] [cursor=pointer]:
+          - /url: /los/
+        - generic [ref=f61e32]:
+          - link [ref=f61e34] [cursor=pointer]:
+            - /url: /los/
+          - generic [ref=f61e36]:
+            - text: /
+            - heading "Cases" [level=1] [ref=f61e37]
+          - generic [ref=f61e38]:
+            - text: /
+            - link "details.php" [ref=f61e39] [cursor=pointer]:
+              - /url: "#"
+      - button "Search" [ref=f61e42] [cursor=pointer]:
+        - textbox "Navigate to"
+        - generic [ref=f61e44]:
+          - generic:
+            - generic: Ctrl
+            - generic: +
+            - generic: /
+      - generic [ref=f61e45]:
+        - link "JSSO" [ref=f61e47] [cursor=pointer]:
+          - /url: https://borneo-dev-apps-ocp.adira.co.id/jsso
+        - generic [ref=f61e52] [cursor=pointer]:
+          - generic [ref=f61e53]: AI
+          - generic [ref=f61e54]:
+            - generic [ref=f61e55]: Andi Irawan
+            - generic [ref=f61e56]: SO D
+  - navigation:
+    - list [ref=f61e58]:
+      - listitem:
+        - link [ref=f61e59] [cursor=pointer]:
+          - /url: /los/z/Home/?_in_=1
+      - listitem:
+        - link [ref=f61e61] [cursor=pointer]:
+          - /url: /los/z/CreditSim/?_in_=1
+        - link "Credit Simulation" [ref=f61e63] [cursor=pointer]:
+          - /url: /los/z/CreditSim/?_in_=1
+      - listitem:
+        - link [ref=f61e64] [cursor=pointer]:
+          - /url: /los/z/NewApp/?_in_=1
+        - link "New Application" [ref=f61e66] [cursor=pointer]:
+          - /url: /los/z/NewApp/?_in_=1
+      - listitem:
+        - link [ref=f61e67] [cursor=pointer]:
+          - /url: /los/z/LEADS/?_in_=1
+        - link "Leads" [ref=f61e69] [cursor=pointer]:
+          - /url: /los/z/LEADS/?_in_=1
+      - listitem:
+        - link [ref=f61e70] [cursor=pointer]:
+          - /url: /los/z/PLAFOND/?_in_=1
+        - link "Pengajuan Order" [ref=f61e72] [cursor=pointer]:
+          - /url: /los/z/PLAFOND/?_in_=1
+      - listitem:
+        - link [ref=f61e73] [cursor=pointer]:
+          - /url: /los/z/Cases/?_in_=1
+        - link "Cases" [ref=f61e75] [cursor=pointer]:
+          - /url: /los/z/Cases/?_in_=1
+      - listitem:
+        - link [ref=f61e76] [cursor=pointer]:
+          - /url: /los/z/MAS/?_in_=1
+        - link "Manual Assign Surveyor" [ref=f61e78] [cursor=pointer]:
+          - /url: /los/z/MAS/?_in_=1
+      - listitem:
+        - link [ref=f61e79] [cursor=pointer]:
+          - /url: /los/z/Reliever/?_in_=1
+        - link "Reliever" [ref=f61e81] [cursor=pointer]:
+          - /url: /los/z/Reliever/?_in_=1
+      - listitem
+    - list [ref=f61e85]:
+      - listitem [ref=f61e86]:
+        - link "Borneo LOS" [ref=f61e87] [cursor=pointer]:
+          - /url: /los/z/Home/?_in_=1
+      - listitem [ref=f61e91]:
+        - link "Credit Simulation" [ref=f61e92] [cursor=pointer]:
+          - /url: /los/z/CreditSim/?_in_=1
+      - listitem [ref=f61e95]:
+        - link "New Application" [ref=f61e96] [cursor=pointer]:
+          - /url: /los/z/NewApp/?_in_=1
+      - listitem [ref=f61e99]:
+        - link "Leads" [ref=f61e100] [cursor=pointer]:
+          - /url: /los/z/LEADS/?_in_=1
+      - listitem [ref=f61e103]:
+        - link "Pengajuan Order" [ref=f61e104] [cursor=pointer]:
+          - /url: /los/z/PLAFOND/?_in_=1
+      - listitem [ref=f61e107]:
+        - link "Cases" [ref=f61e108] [cursor=pointer]:
+          - /url: /los/z/Cases/?_in_=1
+      - listitem [ref=f61e111]:
+        - link "Manual Assign Surveyor" [ref=f61e112] [cursor=pointer]:
+          - /url: /los/z/MAS/?_in_=1
+      - listitem [ref=f61e115]:
+        - link "Reliever" [ref=f61e116] [cursor=pointer]:
+          - /url: /los/z/Reliever/?_in_=1
+      - listitem [ref=f61e119]:
+        - generic [ref=f61e120] [cursor=pointer]: Collapse navigation
+  - heading "(Uninitialised Slideover)" [level=2] [ref=f61e126]
+  - generic [ref=f61e129]:
+    - text: "[2026-07-28T15:30:17.863910+08:00] SYSTEM DEBUG: (oci8): SELECT DOM_NAME, DOM_TITLE, DOM_ICON FROM kbdomain WHERE DOM_VISIBLE='Y' ORDER BY DOM_ORDER (0.0008)"
+    - generic [ref=f61e130] [cursor=pointer]: Show Details
+    - separator [ref=f61e131]
+  - generic [ref=f61e132]:
+    - text: "[2026-07-28T15:30:17.865654+08:00] SYSTEM DEBUG: (oci8): SELECT SDOM_DOM_NAME, SDOM_TITLE, SDOM_FILENAME, SDOM_CODE FROM kbsubdomain WHERE SDOM_VISIBLE='Y' ORDER BY SDOM_DOM_NAME, SDOM_ORDER (0.0009)"
+    - generic [ref=f61e133] [cursor=pointer]: Show Details
+    - separator [ref=f61e134]
+  - generic [ref=f61e135]:
+    - text: "[2026-07-28T15:30:17.866463+08:00] SYSTEM DEBUG: (oci8): SELECT CTL_ID, CTL_PID, CTL_NAME, CTL_URL, CTL_DOMAIN FROM KBTREECTL WHERE CTL_VISIBLE = 'Y' (0.0006)"
+    - generic [ref=f61e136] [cursor=pointer]: Show Details
+    - separator [ref=f61e137]
+  - generic [ref=f61e138]:
+    - text: "[2026-07-28T15:30:17.872987+08:00] SYSTEM DEBUG: (oci8): SELECT LANG_CODE, LANG_NAME FROM KBLANG WHERE LANG_ACTIVE='Y' ORDER BY LANG_NAME (0.0007)"
+    - generic [ref=f61e139] [cursor=pointer]: Show Details
+    - separator [ref=f61e140]
+  - generic [ref=f61e141]:
+    - text: "[2026-07-28T15:30:17.873832+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.0004)"
+    - generic [ref=f61e142] [cursor=pointer]: Show Details
+    - separator [ref=f61e143]
+  - main [ref=f61e144]:
+    - generic [ref=f61e145]:
+      - text: "[2026-07-28T15:30:17.875164+08:00] SYSTEM DEBUG: (oci8): select dom_name, dom_title, dom_color, dom_icon, DOM_CAT from kbdomain where dom_visible='Y' order by dom_order (0.0004)"
+      - generic [ref=f61e146] [cursor=pointer]: Show Details
+      - separator [ref=f61e147]
+    - generic [ref=f61e148]:
+      - text: "[2026-07-28T15:30:17.876404+08:00] SYSTEM DEBUG: (oci8): select * from kbsubdomain where SDOM_VISIBLE='Y' order by SDOM_DOM_NAME, SDOM_ORDER (0.0004)"
+      - generic [ref=f61e149] [cursor=pointer]: Show Details
+      - separator [ref=f61e150]
+    - generic [ref=f61e151]:
+      - text: "[2026-07-28T15:30:17.937856+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM user_tables WHERE table_name = :0 [ (0=>'KBCONTRACT_SEQ') ] (0.0022)"
+      - generic [ref=f61e152] [cursor=pointer]: Show Details
+      - separator [ref=f61e153]
+    - generic [ref=f61e154]:
+      - text: "[2026-07-28T15:30:17.949987+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_NAME FROM JCASE JOIN JROLE ON R_CASE_ID = C_ID AND R_ROLE = 'BORR' JOIN JCIF ON CIF_ID = R_CIF_ID WHERE C_ID = :0 [ (0=>'8042') ] (0.001)"
+      - generic [ref=f61e155] [cursor=pointer]: Show Details
+      - separator [ref=f61e156]
+    - generic [ref=f61e157]:
+      - text: "[2026-07-28T15:30:17.951272+08:00] SYSTEM DEBUG: (oci8): SELECT C_ID, C_APP_NO, CIF_NAME, CIF_PRIMARYID, NVL(CIF_NO,'-') CIF_NO FROM JCASE JOIN JROLE ON R_CASE_ID = C_ID AND R_ROLE = 'BORR' JOIN JCIF ON CIF_ID = R_CIF_ID WHERE C_ID = :0 [ (0=>'8042') ] (0.001)"
+      - generic [ref=f61e158] [cursor=pointer]: Show Details
+      - separator [ref=f61e159]
+    - generic [ref=f61e160]:
+      - text: "[2026-07-28T15:30:17.951519+08:00] SYSTEM DEBUG: cache: /tmp/e3/d5/adodb_e3d57c0b0ac253279a926f75fe1a7835.cache"
+      - generic [ref=f61e161] [cursor=pointer]: Show Details
+      - separator [ref=f61e162]
+    - generic [ref=f61e163]:
+      - text: "[2026-07-28T15:30:17.952380+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_NAME FROM JCASE JOIN JROLE ON R_CASE_ID = C_ID AND R_ROLE = 'BORR' JOIN JCIF ON CIF_ID = R_CIF_ID WHERE C_ID = :0 [ (0=>'8042') ] (0.0008)"
+      - generic [ref=f61e164] [cursor=pointer]: Show Details
+      - separator [ref=f61e165]
+    - generic [ref=f61e166]:
+      - text: "[2026-07-28T15:30:17.953542+08:00] SYSTEM DEBUG: (oci8): SELECT C_ID, C_APP_NO, CIF_NAME, CIF_PRIMARYID, NVL(CIF_NO,'-') CIF_NO, NVL(C_SCF_ID,'-') C_SCF_ID, C_APP_TYPE, NVL(C_CASE_OWNER, '-') C_CASE_OWNER, NVL(C_CASE_STATUS,'-') C_CASE_STATUS FROM JCASE JOIN JROLE ON R_CASE_ID = C_ID AND R_ROLE = 'BORR' JOIN JCIF ON CIF_ID = R_CIF_ID WHERE C_ID = :0 [ (0=>'8042') ] (0.0008)"
+      - generic [ref=f61e167] [cursor=pointer]: Show Details
+      - separator [ref=f61e168]
+    - generic [ref=f61e169]:
+      - text: "[2026-07-28T15:30:17.954330+08:00] SYSTEM DEBUG: (oci8): SELECT BJ_JOB, BJ_STATUS, BJ_ERROR_MESSAGE, BJ_UPDATED_AT FROM JBACKGROUND_JOBS WHERE BJ_C_ID = :0 AND BJ_JOB LIKE :1 ORDER BY BJ_CREATED_AT ASC [ (0=>'8042') (1=>'%\\Jobs\\Integration\\%') ] (0.0006)"
+      - generic [ref=f61e170] [cursor=pointer]: Show Details
+      - separator [ref=f61e171]
+    - generic [ref=f61e172]:
+      - text: "[2026-07-28T15:30:17.963627+08:00] SYSTEM DEBUG: (oci8): SELECT jq.*, kbq.*, FLOOR(JDATE_DIFF( Q_TIMESTAMP,sysdate,'D')) PASTDAYS,to_char(Q_TIMESTAMP,'DD Mon YYYY') STARTDT, S_WORKLIST_POOL FROM JQUEUE jq LEFT JOIN KBQTYPE kbq ON Q_TYPE = QU_CODE join kbstep on s_stepcat = qu_stepcat and S_BACODE = qu_BACODE and s_stagecat = qu_stagecat WHERE Q_CASEKEY = :0 order by Q_TIMESTAMP desc [ (0=>'8042') ] (0.0029)"
+      - generic [ref=f61e173] [cursor=pointer]: Show Details
+      - separator [ref=f61e174]
+    - generic [ref=f61e175]:
+      - text: "[2026-07-28T15:30:17.966526+08:00] SYSTEM DEBUG: (oci8): select kbstep.*,QU_CODE, getpermgroup(qu_code) groupperm from kbstep join kbqtype on s_stepcat=qu_stepcat and qu_stagecat=s_stagecat and QU_BACODE = s_bacode where s_stepcat=:0 and s_stagecat=:1 and s_bacode=:2 [ (0=>'PRE_SCRG') (1=>'PRE_SCRG_CMML_INDU') (2=>'LOAN') ] (0.001)"
+      - generic [ref=f61e176] [cursor=pointer]: Show Details
+      - separator [ref=f61e177]
+    - generic [ref=f61e178]:
+      - text: "[2026-07-28T15:30:17.969917+08:00] SYSTEM DEBUG: (oci8): select kbstep.*,QU_CODE, getpermgroup(qu_code) groupperm from kbstep join kbqtype on s_stepcat=qu_stepcat and qu_stagecat=s_stagecat and QU_BACODE = s_bacode where s_stepcat=:0 and s_stagecat=:1 and s_bacode=:2 [ (0=>'PRE_SCRG') (1=>'PRE_SCRG_CMML_INDU') (2=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e179] [cursor=pointer]: Show Details
+      - separator [ref=f61e180]
+    - generic [ref=f61e181]:
+      - text: "[2026-07-28T15:30:17.973167+08:00] SYSTEM DEBUG: (oci8): SELECT * FROM KBSTAGE WHERE STG_BACODE = :0 AND STG_STAGECAT = :1 [ (0=>'LOAN') (1=>'PRE_SCRG_CMML_INDU') ] (0.0007)"
+      - generic [ref=f61e182] [cursor=pointer]: Show Details
+      - separator [ref=f61e183]
+    - generic [ref=f61e184]:
+      - text: "[2026-07-28T15:30:17.975295+08:00] SYSTEM DEBUG: (oci8): select count(*) from jrelieve_period where rp_reliever = :0 and rp_user = :1 and trunc(sysdate) between rp_start_dt and rp_end_dt and rp_is_cancel <> 'Y' [ (0=>'10047641') (1=>'10047641') ] (0.0008)"
+      - generic [ref=f61e185] [cursor=pointer]: Show Details
+      - separator [ref=f61e186]
+    - generic [ref=f61e187]:
+      - text: "[2026-07-28T15:30:17.976102+08:00] SYSTEM DEBUG: (oci8): SELECT Q_REF2 FROM JQUEUE WHERE Q_ID = :0 [ (0=>'1223328') ] (0.0006)"
+      - generic [ref=f61e188] [cursor=pointer]: Show Details
+      - separator [ref=f61e189]
+    - generic [ref=f61e190]: "Debug: Determined contract ID: null from queue ID: 1223328"
+    - generic [ref=f61e191]:
+      - text: "[2026-07-28T15:30:17.977157+08:00] SYSTEM DEBUG: (oci8): SELECT RC_CODE, R_CODE, R_DESC, R_RULE, R_MESSAGE FROM KBRULES_ASSOC JOIN KBRULECAT ON RA_BAID = RC_BAID AND RA_RC_CODE = RC_CODE JOIN KBRULES ON RA_BAID = R_BAID AND RA_R_CODE = R_CODE WHERE RA_BAID = :0 AND RA_RC_CODE = :1 [ (0=>'LOAN') (1=>'CASE_SCREEN_WARNING') ] (0.0007)"
+      - generic [ref=f61e192] [cursor=pointer]: Show Details
+      - separator [ref=f61e193]
+    - generic [ref=f61e194]:
+      - text: "[2026-07-28T15:30:17.977972+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'ADDR_LATLONG_EXISTS') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e195] [cursor=pointer]: Show Details
+      - separator [ref=f61e196]
+    - generic [ref=f61e197]:
+      - text: "[2026-07-28T15:30:17.978868+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN CA_LATITUDE IS NOT NULL AND CA_LONGITUDE IS NOT NULL THEN 1 ELSE 0 END FROM JCIF_ADDRESS JOIN JROLE ON R_CIF_ID = CA_CIFID WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' AND CA_TYPE IN ('01', 'DOM') AND ROWNUM = 1 (0.0008)"
+      - generic [ref=f61e198] [cursor=pointer]: Show Details
+      - separator [ref=f61e199]
+    - generic [ref=f61e200]:
+      - text: "[2026-07-28T15:30:17.979473+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'LO_APP_TYPE') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e201] [cursor=pointer]: Show Details
+      - separator [ref=f61e202]
+    - generic [ref=f61e203]:
+      - text: "[2026-07-28T15:30:17.980022+08:00] SYSTEM DEBUG: (oci8): SELECT C_APP_TYPE FROM JCASE WHERE C_ID = '8042' (0.0004)"
+      - generic [ref=f61e204] [cursor=pointer]: Show Details
+      - separator [ref=f61e205]
+    - generic [ref=f61e206]: Debug Mode Turned on
+    - generic [ref=f61e207]: "before ufo parsed str: {$ADDR_LATLONG_EXISTS} == 1 || {$LO_APP_TYPE} == 'FLEET'"
+    - generic [ref=f61e208]: "after ufo parsed str: '' == 1 || 'COMMERCIAL' == 'FLEET'"
+    - generic [ref=f61e209]:
+      - text: "[2026-07-28T15:30:17.982355+08:00] SYSTEM DEBUG: (oci8): SELECT jq.*, kbq.*, FLOOR(JDATE_DIFF( Q_TIMESTAMP,sysdate,'D')) PASTDAYS,to_char(Q_TIMESTAMP,'DD Mon YYYY') STARTDT, S_WORKLIST_POOL FROM JQUEUE jq LEFT JOIN KBQTYPE kbq ON Q_TYPE = QU_CODE join kbstep on s_stepcat = qu_stepcat and S_BACODE = qu_BACODE and s_stagecat = qu_stagecat WHERE Q_CASEKEY = :0 order by Q_TIMESTAMP desc [ (0=>'8042') ] (0.0021)"
+      - generic [ref=f61e210] [cursor=pointer]: Show Details
+      - separator [ref=f61e211]
+    - generic [ref=f61e212]:
+      - text: "[2026-07-28T15:30:17.984432+08:00] SYSTEM DEBUG: (oci8): select count(*) from jrelieve_period where rp_reliever = :0 and rp_user = :1 and trunc(sysdate) between rp_start_dt and rp_end_dt and rp_is_cancel <> 'Y' [ (0=>'10047641') (1=>'10047641') ] (0.0006)"
+      - generic [ref=f61e213] [cursor=pointer]: Show Details
+      - separator [ref=f61e214]
+    - generic [ref=f61e215]:
+      - text: "[2026-07-28T15:30:17.985923+08:00] SYSTEM DEBUG: (oci8): SELECT JQUEUE.*, KBQTYPE.*, FLOOR(JDATE_DIFF( Q_TIMESTAMP,sysdate,'D')) PASTDAYS,to_char(Q_TIMESTAMP,'DD Mon YYYY') STARTDT, S_WORKLIST_POOL FROM JQUEUE LEFT JOIN KBQTYPE ON Q_TYPE = QU_CODE join kbstep on s_stepcat = qu_stepcat and s_stagecat = qu_stagecat WHERE Q_ID = :0 [ (0=>'1223328') ] (0.0014)"
+      - generic [ref=f61e216] [cursor=pointer]: Show Details
+      - separator [ref=f61e217]
+    - generic [ref=f61e218]: "(COMP)OriginationCaseViewer in /app/www/html/los/component/OriginationCaseViewer/src/OriginationCaseViewer.php on line 95 says:'Resource include error for details of type css: Resource not found!'"
+    - generic [ref=f61e219]: "(COMP)OriginationCaseViewer in /app/www/html/los/component/OriginationCaseViewer/src/OriginationCaseViewer.php on line 83 says:'Resource include error for warning-messages of type js: Resource not found!'"
+    - generic [ref=f61e220]: "(COMP)OriginationCaseViewer in /app/www/html/los/component/OriginationCaseViewer/src/OriginationCaseViewer.php on line 83 says:'Resource include error for case_screen of type js: Resource not found!'"
+    - generic [ref=f61e221]:
+      - text: "[2026-07-28T15:30:17.990026+08:00] SYSTEM DEBUG: (oci8): SELECT jq.*, kbq.*, FLOOR(JDATE_DIFF( Q_TIMESTAMP,sysdate,'D')) PASTDAYS,to_char(Q_TIMESTAMP,'DD Mon YYYY') STARTDT, S_WORKLIST_POOL FROM JQUEUE jq LEFT JOIN KBQTYPE kbq ON Q_TYPE = QU_CODE join kbstep on s_stepcat = qu_stepcat and S_BACODE = qu_BACODE and s_stagecat = qu_stagecat WHERE Q_CASEKEY = :0 order by Q_TIMESTAMP desc [ (0=>'8042') ] (0.0024)"
+      - generic [ref=f61e222] [cursor=pointer]: Show Details
+      - separator [ref=f61e223]
+    - generic [ref=f61e224]:
+      - text: "[2026-07-28T15:30:17.992037+08:00] SYSTEM DEBUG: (oci8): select count(*) from jrelieve_period where rp_reliever = :0 and rp_user = :1 and trunc(sysdate) between rp_start_dt and rp_end_dt and rp_is_cancel <> 'Y' [ (0=>'10047641') (1=>'10047641') ] (0.0005)"
+      - generic [ref=f61e225] [cursor=pointer]: Show Details
+      - separator [ref=f61e226]
+    - generic [ref=f61e227]: "(COMP)OriginationCaseViewer in /app/www/html/los/component/OriginationCaseViewer/src/OriginationCaseViewer.php on line 83 says:'Resource include error for storyboard of type js: Resource not found!'"
+    - generic [ref=f61e228]:
+      - text: "[2026-07-28T15:30:18.092021+08:00] SYSTEM DEBUG: (oci8): select kbcase_storyboard.*, tab_page, st_page from kbcase_storyboard left join kbcasetabs k on story_tab = tab_code left join kbsubtabs on story_subtab = st_code and story_tab = st_tab WHERE story_visible = 'Y' AND (trim(story_steps) is null or incollection(story_steps, :0) > 0) order by story_seq [ (0=>'LOAN_PRE_SCRG_CMML_INDU_PRE_SCRG') ] (0.0996)"
+      - generic [ref=f61e229] [cursor=pointer]: Show Details
+      - separator [ref=f61e230]
+    - generic [ref=f61e231]:
+      - text: "[2026-07-28T15:30:18.093074+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_GROUP') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e232] [cursor=pointer]: Show Details
+      - separator [ref=f61e233]
+    - generic [ref=f61e234]:
+      - text: "[2026-07-28T15:30:18.094123+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_GROUP FROM JCIF JOIN JROLE ON CIF_ID = R_CIF_ID AND R_ROLE = 'BORR' WHERE R_CASE_ID = '8042' ORDER BY R_ROLENUM (0.0009)"
+      - generic [ref=f61e235] [cursor=pointer]: Show Details
+      - separator [ref=f61e236]
+    - generic [ref=f61e237]:
+      - text: "[2026-07-28T15:30:18.094853+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_MARITAL_STATUS') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e238] [cursor=pointer]: Show Details
+      - separator [ref=f61e239]
+    - generic [ref=f61e240]:
+      - text: "[2026-07-28T15:30:18.095623+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_MARITAL_STS FROM JCIF JOIN JROLE ON CIF_ID = R_CIF_ID AND R_ROLE = 'BORR' WHERE R_CASE_ID = '8042' ORDER BY R_ROLENUM (0.0007)"
+      - generic [ref=f61e241] [cursor=pointer]: Show Details
+      - separator [ref=f61e242]
+    - generic [ref=f61e243]:
+      - text: "[2026-07-28T15:30:18.096278+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CHK_SPOUSE_INFO') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e244] [cursor=pointer]: Show Details
+      - separator [ref=f61e245]
+    - generic [ref=f61e246]:
+      - text: "[2026-07-28T15:30:18.098104+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN EXISTS ( SELECT 1 FROM JROLE r JOIN JCIF c ON c.CIF_ID = r.R_CIF_ID WHERE r.R_CASE_ID = '8042' AND r.R_ROLE = 'SPOUSE' AND r.R_ROLENUM = 1 AND TRIM(r.R_ROLE) IS NOT NULL AND TRIM(c.CIF_PRIMARYIDTYPE) IS NOT NULL AND TRIM(c.CIF_PRIMARYID) IS NOT NULL AND TRIM(c.CIF_NAME) IS NOT NULL AND TRIM(c.CIF_BIRTHPLACE) IS NOT NULL AND TRIM(c.CIF_GENDER) IS NOT NULL AND c.CIF_DOB IS NOT NULL AND EXISTS ( SELECT 1 FROM JCIF_RELATIONSHIP rel WHERE rel.REL_CASEID = r.R_CASE_ID AND rel.REL_CIFID = r.R_CIF_ID AND TRIM(rel.REL_RELATIONSHIP) IS NOT NULL ) AND EXISTS ( SELECT 1 FROM JCIF_ADDRESS ca WHERE ca.CA_CIFID = r.R_CIF_ID AND TRIM(ca.CA_ADDR1) IS NOT NULL AND TRIM(ca.CA_ADDR2) IS NOT NULL AND TRIM(ca.CA_ADDR3) IS NOT NULL ) AND EXISTS ( SELECT 1 FROM JCIF_PHONE cp WHERE cp.CP_CIFID = r.R_CIF_ID AND cp.CP_TYPE = 'HP' AND TRIM(cp.CP_TELNO) IS NOT NULL AND TRIM(cp.CP_METHOD) IS NOT NULL ) ) THEN 1 ELSE 0 END AS SPOUSE_INFO_COMPLETE FROM dual (0.0017)"
+      - generic [ref=f61e247] [cursor=pointer]: Show Details
+      - separator [ref=f61e248]
+    - generic [ref=f61e249]:
+      - text: "[2026-07-28T15:30:18.098899+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_GET_AGE') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e250] [cursor=pointer]: Show Details
+      - separator [ref=f61e251]
+    - generic [ref=f61e252]:
+      - text: "[2026-07-28T15:30:18.099682+08:00] SYSTEM DEBUG: (oci8): SELECT TRUNC(MONTHS_BETWEEN(SYSDATE, c.CIF_DOB) / 12) AS BORROWER_AGE FROM JROLE r JOIN JCIF c ON c.CIF_ID = r.R_CIF_ID WHERE r.R_CASE_ID = '8042' AND r.R_ROLE = 'BORR' AND r.R_ROLENUM = 1 (0.0007)"
+      - generic [ref=f61e253] [cursor=pointer]: Show Details
+      - separator [ref=f61e254]
+    - generic [ref=f61e255]:
+      - text: "[2026-07-28T15:30:18.100255+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_MARITAL_STATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e256] [cursor=pointer]: Show Details
+      - separator [ref=f61e257]
+    - generic [ref=f61e258]:
+      - text: "[2026-07-28T15:30:18.101058+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_MARITAL_STS FROM JCIF JOIN JROLE ON CIF_ID = R_CIF_ID AND R_ROLE = 'BORR' WHERE R_CASE_ID = '8042' ORDER BY R_ROLENUM (0.0007)"
+      - generic [ref=f61e259] [cursor=pointer]: Show Details
+      - separator [ref=f61e260]
+    - generic [ref=f61e261]:
+      - text: "[2026-07-28T15:30:18.101839+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CHK_GUAR_INFO') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e262] [cursor=pointer]: Show Details
+      - separator [ref=f61e263]
+    - generic [ref=f61e264]:
+      - text: "[2026-07-28T15:30:18.103207+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN EXISTS ( SELECT 1 FROM JROLE r WHERE r.R_CASE_ID = '8042' AND r.R_ROLE = 'GUAR' ) AND NOT EXISTS ( SELECT 1 FROM JROLE r JOIN JCIF c ON c.CIF_ID = r.R_CIF_ID WHERE r.R_CASE_ID = '8042' AND r.R_ROLE = 'GUAR' AND ( ( c.CIF_GROUP = 'INDIVIDUAL' AND ( TRIM(c.CIF_PRIMARYID) IS NULL OR TRIM(c.CIF_PRIMARYIDTYPE) IS NULL OR TRIM(c.CIF_NAME) IS NULL OR TRIM(c.CIF_BIRTHPLACE) IS NULL OR c.CIF_DOB IS NULL OR TRIM(c.CIF_GENDER) IS NULL OR NOT EXISTS ( SELECT 1 FROM JCIF_ADDRESS ca WHERE ca.CA_CIFID = c.CIF_ID AND TRIM(ca.CA_ADDR1) IS NOT NULL AND TRIM(ca.CA_ADDR2) IS NOT NULL AND TRIM(ca.CA_ADDR3) IS NOT NULL AND TRIM(ca.CA_TYPE) IS NOT NULL ) OR NOT EXISTS ( SELECT 1 FROM JCIF_RELATIONSHIP rel WHERE rel.REL_CIFID = c.CIF_ID AND TRIM(rel.REL_RELATIONSHIP) IS NOT NULL ) ) ) OR ( c.CIF_GROUP = 'NONINDIVIDUAL' AND ( TRIM(c.CIF_PRIMARYID) IS NULL OR TRIM(c.CIF_NAME) IS NULL OR c.CIF_INCORPORATION_DT IS NULL OR TRIM(c.CIF_CONSTITUTION_CD) IS NULL OR NOT EXISTS ( SELECT 1 FROM JCIF_ADDRESS ca WHERE ca.CA_CIFID = c.CIF_ID AND TRIM(ca.CA_ADDR1) IS NOT NULL AND TRIM(ca.CA_ADDR2) IS NOT NULL AND TRIM(ca.CA_ADDR3) IS NOT NULL AND TRIM(ca.CA_TYPE) IS NOT NULL ) ) ) OR c.CIF_GROUP NOT IN ('INDIVIDUAL', 'NONINDIVIDUAL') OR c.CIF_GROUP IS NULL ) ) THEN 1 ELSE 0 END AS GUAR_COMPLETE_FLAG FROM DUAL (0.0011)"
+      - generic [ref=f61e265] [cursor=pointer]: Show Details
+      - separator [ref=f61e266]
+    - generic [ref=f61e267]:
+      - text: "[2026-07-28T15:30:18.103969+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_GROUP') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e268] [cursor=pointer]: Show Details
+      - separator [ref=f61e269]
+    - generic [ref=f61e270]:
+      - text: "[2026-07-28T15:30:18.104601+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_GROUP FROM JCIF JOIN JROLE ON CIF_ID = R_CIF_ID AND R_ROLE = 'BORR' WHERE R_CASE_ID = '8042' ORDER BY R_ROLENUM (0.0005)"
+      - generic [ref=f61e271] [cursor=pointer]: Show Details
+      - separator [ref=f61e272]
+    - generic [ref=f61e273]:
+      - text: "[2026-07-28T15:30:18.105233+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_MARITAL_STATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e274] [cursor=pointer]: Show Details
+      - separator [ref=f61e275]
+    - generic [ref=f61e276]:
+      - text: "[2026-07-28T15:30:18.105808+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_MARITAL_STS FROM JCIF JOIN JROLE ON CIF_ID = R_CIF_ID AND R_ROLE = 'BORR' WHERE R_CASE_ID = '8042' ORDER BY R_ROLENUM (0.0005)"
+      - generic [ref=f61e277] [cursor=pointer]: Show Details
+      - separator [ref=f61e278]
+    - generic [ref=f61e279]:
+      - text: "[2026-07-28T15:30:18.106430+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'ST_UP_KTP_SPOUSE') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e280] [cursor=pointer]: Show Details
+      - separator [ref=f61e281]
+    - generic [ref=f61e282]:
+      - text: "[2026-07-28T15:30:18.109623+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(1) FROM JCASE_ATTACHMENT JA JOIN JCHECKITEM J ON JA.ATT_JCITM_ID = J.JCITM_ID WHERE J.JCITM_CODE = 'KTP_SPOUSE' AND JA.ATT_C_ID = '8042' (0.0031)"
+      - generic [ref=f61e283] [cursor=pointer]: Show Details
+      - separator [ref=f61e284]
+    - generic [ref=f61e285]:
+      - text: "[2026-07-28T15:30:18.110369+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_GET_AGE') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e286] [cursor=pointer]: Show Details
+      - separator [ref=f61e287]
+    - generic [ref=f61e288]:
+      - text: "[2026-07-28T15:30:18.111062+08:00] SYSTEM DEBUG: (oci8): SELECT TRUNC(MONTHS_BETWEEN(SYSDATE, c.CIF_DOB) / 12) AS BORROWER_AGE FROM JROLE r JOIN JCIF c ON c.CIF_ID = r.R_CIF_ID WHERE r.R_CASE_ID = '8042' AND r.R_ROLE = 'BORR' AND r.R_ROLENUM = 1 (0.0006)"
+      - generic [ref=f61e289] [cursor=pointer]: Show Details
+      - separator [ref=f61e290]
+    - generic [ref=f61e291]:
+      - text: "[2026-07-28T15:30:18.111666+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CIF_MARITAL_STATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e292] [cursor=pointer]: Show Details
+      - separator [ref=f61e293]
+    - generic [ref=f61e294]:
+      - text: "[2026-07-28T15:30:18.112179+08:00] SYSTEM DEBUG: (oci8): SELECT CIF_MARITAL_STS FROM JCIF JOIN JROLE ON CIF_ID = R_CIF_ID AND R_ROLE = 'BORR' WHERE R_CASE_ID = '8042' ORDER BY R_ROLENUM (0.0004)"
+      - generic [ref=f61e295] [cursor=pointer]: Show Details
+      - separator [ref=f61e296]
+    - generic [ref=f61e297]:
+      - text: "[2026-07-28T15:30:18.112887+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'ST_UP_KTP_GUARANTOR') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e298] [cursor=pointer]: Show Details
+      - separator [ref=f61e299]
+    - generic [ref=f61e300]:
+      - text: "[2026-07-28T15:30:18.113860+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN COUNT(*) = 0 THEN 0 WHEN COUNT(*) = COUNT(JCITM_CODE) THEN 1 ELSE 0 END KTP_UPLOADED FROM JROLE JOIN JCIF ON CIF_ID = R_CIF_ID LEFT JOIN JCASE_ATTACHMENT ON ATT_CIF_ID = CIF_ID LEFT JOIN JCHECKITEM ON JCITM_ID = ATT_JCITM_ID WHERE R_CASE_ID = '8042' AND R_ROLE = 'GUAR' (0.0009)"
+      - generic [ref=f61e301] [cursor=pointer]: Show Details
+      - separator [ref=f61e302]
+    - generic [ref=f61e303]: "(COMP)OriginationCaseViewer in /app/www/html/los/component/OriginationCaseViewer/src/OriginationCaseViewer.php on line 83 says:'Resource include error for action of type js: Resource not found!'"
+    - generic [ref=f61e304]:
+      - text: "[2026-07-28T15:30:18.117888+08:00] SYSTEM DEBUG: (oci8): SELECT jq.*, kbq.*, FLOOR(JDATE_DIFF( Q_TIMESTAMP,sysdate,'D')) PASTDAYS,to_char(Q_TIMESTAMP,'DD Mon YYYY') STARTDT, S_WORKLIST_POOL FROM JQUEUE jq LEFT JOIN KBQTYPE kbq ON Q_TYPE = QU_CODE join kbstep on s_stepcat = qu_stepcat and S_BACODE = qu_BACODE and s_stagecat = qu_stagecat WHERE Q_CASEKEY = :0 order by Q_TIMESTAMP desc [ (0=>'8042') ] (0.0023)"
+      - generic [ref=f61e305] [cursor=pointer]: Show Details
+      - separator [ref=f61e306]
+    - generic [ref=f61e307]:
+      - text: "[2026-07-28T15:30:18.126764+08:00] SYSTEM DEBUG: (oci8): select * from kbcase_button where btn_visible = 'Y' and (incollection(btn_step,:0) =1 or trim(btn_step) is null) order by btn_seq [ (0=>'LOAN_PRE_SCRG_CMML_INDU_PRE_SCRG') ] (0.0072)"
+      - generic [ref=f61e308] [cursor=pointer]: Show Details
+      - separator [ref=f61e309]
+    - generic [ref=f61e310]:
+      - text: "[2026-07-28T15:30:18.127827+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TRIGGER_ADHOC_DPTL') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e311] [cursor=pointer]: Show Details
+      - separator [ref=f61e312]
+    - generic [ref=f61e313]:
+      - text: "[2026-07-28T15:30:18.128923+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN EXISTS (SELECT 1 FROM JQUEUE j WHERE j.Q_CASEKEY = '8042' AND j.Q_STATUS = 'ACTV' AND j.Q_REF2 = '' AND j.Q_TYPE IN ('LOAN_GEN_PO_FLT_PRFM_PRCE_ORDR','LOAN_PRE_LVE_FLEET_PRE_LVE')) AND EXISTS (SELECT 1 FROM JQUEUE d WHERE d.Q_CASEKEY = '8042' AND d.Q_STATUS = 'ACTV' AND d.Q_REF2 = '' AND d.Q_TYPE LIKE 'LOAN_DPTL_APPR_FLEET%') THEN 1 WHEN EXISTS (SELECT 1 FROM JQUEUE j WHERE j.Q_CASEKEY = '8042' AND j.Q_STATUS = 'ACTV' AND j.Q_REF2 = '' AND j.Q_TYPE IN ('LOAN_GEN_PO_FLT_PRFM_PRCE_ORDR','LOAN_PRE_LVE_FLEET_PRE_LVE')) THEN 0 ELSE 2 END AS RESULT FROM dual (0.0009)"
+      - generic [ref=f61e314] [cursor=pointer]: Show Details
+      - separator [ref=f61e315]
+    - generic [ref=f61e316]:
+      - text: "[2026-07-28T15:30:18.129817+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CHK_PDC_EXIST') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e317] [cursor=pointer]: Show Details
+      - separator [ref=f61e318]
+    - generic [ref=f61e319]:
+      - text: "[2026-07-28T15:30:18.130814+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN COUNT(*)>0 THEN 1 ELSE 0 END FROM JFACILITY_PAYMENT_CHEQUES WHERE FPC_C_ID = '8042' AND FPC_UCON_ID ='' (0.0008)"
+      - generic [ref=f61e320] [cursor=pointer]: Show Details
+      - separator [ref=f61e321]
+    - generic [ref=f61e322]:
+      - text: "[2026-07-28T15:30:18.131605+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CHK_PDCADHOC_STAGETRIG') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e323] [cursor=pointer]: Show Details
+      - separator [ref=f61e324]
+    - generic [ref=f61e325]:
+      - text: "[2026-07-28T15:30:18.132737+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN COUNT(*)>0 THEN 1 ELSE 0 END FROM JQUEUE WHERE Q_TYPE IN (SELECT QU_CODE FROM KBSTEP JOIN KBQTYPE ON S_STAGECAT = QU_STAGECAT AND S_STEPCAT = QU_STEPCAT WHERE QU_STAGECAT IN ('DCMT_RCVD','PRE_LVE_FLEET')) AND Q_STATUS = 'ACTV' AND Q_CASEKEY = '8042' AND Q_REF2 = '' (0.001)"
+      - generic [ref=f61e326] [cursor=pointer]: Show Details
+      - separator [ref=f61e327]
+    - generic [ref=f61e328]:
+      - text: "[2026-07-28T15:30:18.133394+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CHK_PDC_TASK_EXIST') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e329] [cursor=pointer]: Show Details
+      - separator [ref=f61e330]
+    - generic [ref=f61e331]:
+      - text: "[2026-07-28T15:30:18.134200+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN COUNT(*)>0 THEN 1 ELSE 0 END FROM JQUEUE WHERE Q_TYPE = 'LOAN_PDC_REG_RVSN_RVSG_RGSD_PDC' AND Q_CASEKEY = '8042' AND Q_REF2 = '' AND Q_STATUS=:0 [ (0=>'ACTV') ] (0.0007)"
+      - generic [ref=f61e332] [cursor=pointer]: Show Details
+      - separator [ref=f61e333]
+    - generic [ref=f61e334]:
+      - text: "[2026-07-28T15:30:18.134909+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TRIGGER_ADHOC_PPYM') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e335] [cursor=pointer]: Show Details
+      - separator [ref=f61e336]
+    - generic [ref=f61e337]:
+      - text: "[2026-07-28T15:30:18.135895+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN EXISTS (SELECT 1 FROM JQUEUE j WHERE j.Q_CASEKEY = '8042' AND j.Q_STATUS = 'ACTV' AND j.Q_REF2 = '' AND j.Q_TYPE IN ('LOAN_GEN_PO_FLT_PRFM_PRCE_ORDR','LOAN_PRE_LVE_FLEET_PRE_LVE')) AND EXISTS (SELECT 1 FROM JQUEUE d WHERE d.Q_CASEKEY = '8042' AND d.Q_STATUS = 'ACTV' AND d.Q_REF2 = '' AND d.Q_TYPE LIKE 'LOAN_PPYM_APPR_FLEET%') THEN 1 WHEN EXISTS (SELECT 1 FROM JQUEUE j WHERE j.Q_CASEKEY = '8042' AND j.Q_STATUS = 'ACTV' AND j.Q_REF2 = '' AND j.Q_TYPE IN ('LOAN_GEN_PO_FLT_PRFM_PRCE_ORDR','LOAN_PRE_LVE_FLEET_PRE_LVE')) THEN 0 ELSE 2 END AS RESULT FROM dual (0.0008)"
+      - generic [ref=f61e338] [cursor=pointer]: Show Details
+      - separator [ref=f61e339]
+    - generic [ref=f61e340]:
+      - text: "[2026-07-28T15:30:18.136695+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'LO_APP_TYPE') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e341] [cursor=pointer]: Show Details
+      - separator [ref=f61e342]
+    - generic [ref=f61e343]:
+      - text: "[2026-07-28T15:30:18.137301+08:00] SYSTEM DEBUG: (oci8): SELECT C_APP_TYPE FROM JCASE WHERE C_ID = '8042' (0.0005)"
+      - generic [ref=f61e344] [cursor=pointer]: Show Details
+      - separator [ref=f61e345]
+    - generic [ref=f61e346]:
+      - text: "[2026-07-28T15:30:18.137854+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'LO_APP_TYPE') (1=>'LOAN') ] (0.0004)"
+      - generic [ref=f61e347] [cursor=pointer]: Show Details
+      - separator [ref=f61e348]
+    - generic [ref=f61e349]:
+      - text: "[2026-07-28T15:30:18.138394+08:00] SYSTEM DEBUG: (oci8): SELECT C_APP_TYPE FROM JCASE WHERE C_ID = '8042' (0.0004)"
+      - generic [ref=f61e350] [cursor=pointer]: Show Details
+      - separator [ref=f61e351]
+    - generic [ref=f61e352]:
+      - text: "[2026-07-28T15:30:18.139809+08:00] SYSTEM DEBUG: (oci8): select * from kbcase_insights where i_cat in (:0) order by i_SEQ [ (0=>'CASESCREEN') ] (0.001)"
+      - generic [ref=f61e353] [cursor=pointer]: Show Details
+      - separator [ref=f61e354]
+    - generic [ref=f61e355]:
+      - text: "[2026-07-28T15:30:18.140941+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_CUSTSTATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e356] [cursor=pointer]: Show Details
+      - separator [ref=f61e357]
+    - generic [ref=f61e358]:
+      - text: "[2026-07-28T15:30:18.150035+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN JCIF.CIF_STATUS IS NULL THEN 'Dedup In Progress' WHEN JCIF.CIF_STATUS = 'NW' THEN 'New' WHEN JCIF.CIF_STATUS = 'AO' THEN 'AO' WHEN JCIF.CIF_STATUS = 'RO' THEN 'RO' END FROM JCIF JOIN JROLE ON R_CIF_ID = CIF_ID LEFT JOIN JINTEGRATION_GRDEDUP ON JROLE.R_CASE_ID = JINTEGRATION_GRDEDUP.JINTGR_CASEID AND JROLE.R_CIF_ID = JINTEGRATION_GRDEDUP.JINTGR_CIFID WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' (0.0089)"
+      - generic [ref=f61e359] [cursor=pointer]: Show Details
+      - separator [ref=f61e360]
+    - generic [ref=f61e361]:
+      - text: "[2026-07-28T15:30:18.151034+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_CUSTSTATUS') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e362] [cursor=pointer]: Show Details
+      - separator [ref=f61e363]
+    - generic [ref=f61e364]:
+      - text: "[2026-07-28T15:30:18.155079+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN JCIF.CIF_STATUS IS NULL THEN 'Dedup In Progress' WHEN JCIF.CIF_STATUS = 'NW' THEN 'New' WHEN JCIF.CIF_STATUS = 'AO' THEN 'AO' WHEN JCIF.CIF_STATUS = 'RO' THEN 'RO' END FROM JCIF JOIN JROLE ON R_CIF_ID = CIF_ID LEFT JOIN JINTEGRATION_GRDEDUP ON JROLE.R_CASE_ID = JINTEGRATION_GRDEDUP.JINTGR_CASEID AND JROLE.R_CIF_ID = JINTEGRATION_GRDEDUP.JINTGR_CIFID WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' (0.0038)"
+      - generic [ref=f61e365] [cursor=pointer]: Show Details
+      - separator [ref=f61e366]
+    - generic [ref=f61e367]:
+      - text: "[2026-07-28T15:30:18.155928+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_CUSTSTATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e368] [cursor=pointer]: Show Details
+      - separator [ref=f61e369]
+    - generic [ref=f61e370]:
+      - text: "[2026-07-28T15:30:18.159025+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN JCIF.CIF_STATUS IS NULL THEN 'Dedup In Progress' WHEN JCIF.CIF_STATUS = 'NW' THEN 'New' WHEN JCIF.CIF_STATUS = 'AO' THEN 'AO' WHEN JCIF.CIF_STATUS = 'RO' THEN 'RO' END FROM JCIF JOIN JROLE ON R_CIF_ID = CIF_ID LEFT JOIN JINTEGRATION_GRDEDUP ON JROLE.R_CASE_ID = JINTEGRATION_GRDEDUP.JINTGR_CASEID AND JROLE.R_CIF_ID = JINTEGRATION_GRDEDUP.JINTGR_CIFID WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' (0.0029)"
+      - generic [ref=f61e371] [cursor=pointer]: Show Details
+      - separator [ref=f61e372]
+    - generic [ref=f61e373]:
+      - text: "[2026-07-28T15:30:18.159818+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'BORR_DEDUP_STATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e374] [cursor=pointer]: Show Details
+      - separator [ref=f61e375]
+    - generic [ref=f61e376]:
+      - text: "[2026-07-28T15:30:18.163378+08:00] SYSTEM DEBUG: (oci8): SELECT STATUS FROM (SELECT CASE WHEN JINTGR_ID IS NULL THEN 'In Progress' WHEN JINTGR_STATUS IS NULL OR JINTGR_STATUS <> 200 THEN 'Failed' ELSE 'Success' END STATUS FROM JROLE LEFT JOIN JINTEGRATION_GRDEDUP ON R_CIF_ID = JINTGR_CIFID AND JINTGR_CASEID = R_CASE_ID WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' ORDER BY JINTGR_ID DESC) WHERE ROWNUM <= 1 (0.0034)"
+      - generic [ref=f61e377] [cursor=pointer]: Show Details
+      - separator [ref=f61e378]
+    - generic [ref=f61e379]:
+      - text: "[2026-07-28T15:30:18.164099+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'BORR_DEDUP_STATUS') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e380] [cursor=pointer]: Show Details
+      - separator [ref=f61e381]
+    - generic [ref=f61e382]:
+      - text: "[2026-07-28T15:30:18.167569+08:00] SYSTEM DEBUG: (oci8): SELECT STATUS FROM (SELECT CASE WHEN JINTGR_ID IS NULL THEN 'In Progress' WHEN JINTGR_STATUS IS NULL OR JINTGR_STATUS <> 200 THEN 'Failed' ELSE 'Success' END STATUS FROM JROLE LEFT JOIN JINTEGRATION_GRDEDUP ON R_CIF_ID = JINTGR_CIFID AND JINTGR_CASEID = R_CASE_ID WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' ORDER BY JINTGR_ID DESC) WHERE ROWNUM <= 1 (0.0032)"
+      - generic [ref=f61e383] [cursor=pointer]: Show Details
+      - separator [ref=f61e384]
+    - generic [ref=f61e385]:
+      - text: "[2026-07-28T15:30:18.168387+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'BORR_DEDUP_STATUS') (1=>'LOAN') ] (0.0004)"
+      - generic [ref=f61e386] [cursor=pointer]: Show Details
+      - separator [ref=f61e387]
+    - generic [ref=f61e388]:
+      - text: "[2026-07-28T15:30:18.171671+08:00] SYSTEM DEBUG: (oci8): SELECT STATUS FROM (SELECT CASE WHEN JINTGR_ID IS NULL THEN 'In Progress' WHEN JINTGR_STATUS IS NULL OR JINTGR_STATUS <> 200 THEN 'Failed' ELSE 'Success' END STATUS FROM JROLE LEFT JOIN JINTEGRATION_GRDEDUP ON R_CIF_ID = JINTGR_CIFID AND JINTGR_CASEID = R_CASE_ID WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' ORDER BY JINTGR_ID DESC) WHERE ROWNUM <= 1 (0.0031)"
+      - generic [ref=f61e389] [cursor=pointer]: Show Details
+      - separator [ref=f61e390]
+    - generic [ref=f61e391]:
+      - text: "[2026-07-28T15:30:18.172597+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CASE_ALL_DUKCAPIL_STS') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e392] [cursor=pointer]: Show Details
+      - separator [ref=f61e393]
+    - generic [ref=f61e394]:
+      - text: "[2026-07-28T15:30:18.175458+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN ( SELECT CASE WHEN COUNT(*) = COUNT( CASE WHEN TPCH_DUKCAPIL = ( SELECT DEF_VAL FROM JDEFAULTS WHERE DEF_KEY = 'CMPLT_INTGRTN_FLAG' AND DEF_USER = '*SYSTEM' ) THEN 1 END ) THEN 1 ELSE 0 END FROM JTHIRD_PARTY_CHECKING WHERE TPCH_ACTIVE = 'Y' AND TPCH_C_ID = 8042 AND TPCH_DUKCAPIL IS NOT NULL ) = 0 THEN 'In Progress' WHEN EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) AND ( CIFDUKCAPIL_NIK = 0 OR CIFDUKCAPIL_FULL_NAME = 0 OR CIFDUKCAPIL_BIRTH_DATE = 0 OR CIFDUKCAPIL_BIRTH_PLACE = 0 OR CIFDUKCAPIL_GENDER = 0 OR CIFDUKCAPIL_MARITAL_STATUS = 0 OR CIFDUKCAPIL_MOTHER_FULL_NAME = 0 OR CIFDUKCAPIL_ADDRESS = 0 ) ) THEN 'Unmatch' WHEN EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) ) AND NOT EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) AND ( NVL(CIFDUKCAPIL_NIK, -1) != 1 OR NVL(CIFDUKCAPIL_FULL_NAME, -1) != 1 OR NVL(CIFDUKCAPIL_BIRTH_DATE, -1) != 1 OR NVL(CIFDUKCAPIL_BIRTH_PLACE, -1) != 1 OR NVL(CIFDUKCAPIL_GENDER, -1) != 1 OR NVL(CIFDUKCAPIL_MARITAL_STATUS, -1) != 1 OR NVL(CIFDUKCAPIL_MOTHER_FULL_NAME, -1) != 1 OR NVL(CIFDUKCAPIL_ADDRESS, -1) != 1 ) ) THEN 'Match' ELSE 'In Progress' END FROM DUAL (0.0026)"
+      - generic [ref=f61e395] [cursor=pointer]: Show Details
+      - separator [ref=f61e396]
+    - generic [ref=f61e397]:
+      - text: "[2026-07-28T15:30:18.176343+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CASE_ALL_DUKCAPIL_STS') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e398] [cursor=pointer]: Show Details
+      - separator [ref=f61e399]
+    - generic [ref=f61e400]:
+      - text: "[2026-07-28T15:30:18.177985+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN ( SELECT CASE WHEN COUNT(*) = COUNT( CASE WHEN TPCH_DUKCAPIL = ( SELECT DEF_VAL FROM JDEFAULTS WHERE DEF_KEY = 'CMPLT_INTGRTN_FLAG' AND DEF_USER = '*SYSTEM' ) THEN 1 END ) THEN 1 ELSE 0 END FROM JTHIRD_PARTY_CHECKING WHERE TPCH_ACTIVE = 'Y' AND TPCH_C_ID = 8042 AND TPCH_DUKCAPIL IS NOT NULL ) = 0 THEN 'In Progress' WHEN EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) AND ( CIFDUKCAPIL_NIK = 0 OR CIFDUKCAPIL_FULL_NAME = 0 OR CIFDUKCAPIL_BIRTH_DATE = 0 OR CIFDUKCAPIL_BIRTH_PLACE = 0 OR CIFDUKCAPIL_GENDER = 0 OR CIFDUKCAPIL_MARITAL_STATUS = 0 OR CIFDUKCAPIL_MOTHER_FULL_NAME = 0 OR CIFDUKCAPIL_ADDRESS = 0 ) ) THEN 'Unmatch' WHEN EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) ) AND NOT EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) AND ( NVL(CIFDUKCAPIL_NIK, -1) != 1 OR NVL(CIFDUKCAPIL_FULL_NAME, -1) != 1 OR NVL(CIFDUKCAPIL_BIRTH_DATE, -1) != 1 OR NVL(CIFDUKCAPIL_BIRTH_PLACE, -1) != 1 OR NVL(CIFDUKCAPIL_GENDER, -1) != 1 OR NVL(CIFDUKCAPIL_MARITAL_STATUS, -1) != 1 OR NVL(CIFDUKCAPIL_MOTHER_FULL_NAME, -1) != 1 OR NVL(CIFDUKCAPIL_ADDRESS, -1) != 1 ) ) THEN 'Match' ELSE 'In Progress' END FROM DUAL (0.0014)"
+      - generic [ref=f61e401] [cursor=pointer]: Show Details
+      - separator [ref=f61e402]
+    - generic [ref=f61e403]:
+      - text: "[2026-07-28T15:30:18.178839+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CASE_ALL_DUKCAPIL_STS') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e404] [cursor=pointer]: Show Details
+      - separator [ref=f61e405]
+    - generic [ref=f61e406]:
+      - text: "[2026-07-28T15:30:18.181066+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN ( SELECT CASE WHEN COUNT(*) = COUNT( CASE WHEN TPCH_DUKCAPIL = ( SELECT DEF_VAL FROM JDEFAULTS WHERE DEF_KEY = 'CMPLT_INTGRTN_FLAG' AND DEF_USER = '*SYSTEM' ) THEN 1 END ) THEN 1 ELSE 0 END FROM JTHIRD_PARTY_CHECKING WHERE TPCH_ACTIVE = 'Y' AND TPCH_C_ID = 8042 AND TPCH_DUKCAPIL IS NOT NULL ) = 0 THEN 'In Progress' WHEN EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) AND ( CIFDUKCAPIL_NIK = 0 OR CIFDUKCAPIL_FULL_NAME = 0 OR CIFDUKCAPIL_BIRTH_DATE = 0 OR CIFDUKCAPIL_BIRTH_PLACE = 0 OR CIFDUKCAPIL_GENDER = 0 OR CIFDUKCAPIL_MARITAL_STATUS = 0 OR CIFDUKCAPIL_MOTHER_FULL_NAME = 0 OR CIFDUKCAPIL_ADDRESS = 0 ) ) THEN 'Unmatch' WHEN EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) ) AND NOT EXISTS ( SELECT 1 FROM JCIF_DUKCAPIL_CHECK_RESULT WHERE CIFDUKCAPIL_CASEID = '8042' AND CIFDUKCAPIL_CIFID = ( SELECT R_CIF_ID FROM JROLE WHERE R_CASE_ID = '8042' AND R_ROLE = 'BORR' AND R_ROLENUM = 1 ) AND ( NVL(CIFDUKCAPIL_NIK, -1) != 1 OR NVL(CIFDUKCAPIL_FULL_NAME, -1) != 1 OR NVL(CIFDUKCAPIL_BIRTH_DATE, -1) != 1 OR NVL(CIFDUKCAPIL_BIRTH_PLACE, -1) != 1 OR NVL(CIFDUKCAPIL_GENDER, -1) != 1 OR NVL(CIFDUKCAPIL_MARITAL_STATUS, -1) != 1 OR NVL(CIFDUKCAPIL_MOTHER_FULL_NAME, -1) != 1 OR NVL(CIFDUKCAPIL_ADDRESS, -1) != 1 ) ) THEN 'Match' ELSE 'In Progress' END FROM DUAL (0.002)"
+      - generic [ref=f61e407] [cursor=pointer]: Show Details
+      - separator [ref=f61e408]
+    - generic [ref=f61e409]:
+      - text: "[2026-07-28T15:30:18.181845+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INSTINCT') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e410] [cursor=pointer]: Show Details
+      - separator [ref=f61e411]
+    - generic [ref=f61e412]:
+      - text: "[2026-07-28T15:30:18.186472+08:00] SYSTEM DEBUG: (oci8): SELECT CASE JINTINSTINCT_FRAUD_ALERT WHEN 'S' THEN 'Suspect' WHEN 'C' THEN 'Clean' END STATUS FROM JINTEGRATION_FRAUDCHECK_INSTINCT JOIN JROLE ON R_CIF_ID = JINTINSTINCT_CIF_ID AND R_CASE_ID = JINTINSTINCT_CASE_ID AND R_ROLE = 'BORR' WHERE JINTINSTINCT_CASE_ID = '8042' ORDER BY JINTINSTINCT_ID DESC FETCH FIRST 1 ROWS ONLY (0.0045)"
+      - generic [ref=f61e413] [cursor=pointer]: Show Details
+      - separator [ref=f61e414]
+    - generic [ref=f61e415]:
+      - text: "[2026-07-28T15:30:18.187232+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INSTINCT') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e416] [cursor=pointer]: Show Details
+      - separator [ref=f61e417]
+    - generic [ref=f61e418]:
+      - text: "[2026-07-28T15:30:18.189729+08:00] SYSTEM DEBUG: (oci8): SELECT CASE JINTINSTINCT_FRAUD_ALERT WHEN 'S' THEN 'Suspect' WHEN 'C' THEN 'Clean' END STATUS FROM JINTEGRATION_FRAUDCHECK_INSTINCT JOIN JROLE ON R_CIF_ID = JINTINSTINCT_CIF_ID AND R_CASE_ID = JINTINSTINCT_CASE_ID AND R_ROLE = 'BORR' WHERE JINTINSTINCT_CASE_ID = '8042' ORDER BY JINTINSTINCT_ID DESC FETCH FIRST 1 ROWS ONLY (0.0024)"
+      - generic [ref=f61e419] [cursor=pointer]: Show Details
+      - separator [ref=f61e420]
+    - generic [ref=f61e421]:
+      - text: "[2026-07-28T15:30:18.190858+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INSTINCT') (1=>'LOAN') ] (0.001)"
+      - generic [ref=f61e422] [cursor=pointer]: Show Details
+      - separator [ref=f61e423]
+    - generic [ref=f61e424]:
+      - text: "[2026-07-28T15:30:18.193425+08:00] SYSTEM DEBUG: (oci8): SELECT CASE JINTINSTINCT_FRAUD_ALERT WHEN 'S' THEN 'Suspect' WHEN 'C' THEN 'Clean' END STATUS FROM JINTEGRATION_FRAUDCHECK_INSTINCT JOIN JROLE ON R_CIF_ID = JINTINSTINCT_CIF_ID AND R_CASE_ID = JINTINSTINCT_CASE_ID AND R_ROLE = 'BORR' WHERE JINTINSTINCT_CASE_ID = '8042' ORDER BY JINTINSTINCT_ID DESC FETCH FIRST 1 ROWS ONLY (0.0024)"
+      - generic [ref=f61e425] [cursor=pointer]: Show Details
+      - separator [ref=f61e426]
+    - generic [ref=f61e427]:
+      - text: "[2026-07-28T15:30:18.194049+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CASE_STS') (1=>'LOAN') ] (0.0004)"
+      - generic [ref=f61e428] [cursor=pointer]: Show Details
+      - separator [ref=f61e429]
+    - generic [ref=f61e430]:
+      - text: "[2026-07-28T15:30:18.194915+08:00] SYSTEM DEBUG: (oci8): SELECT k.kl_desc FROM JCASE j JOIN KBLOOKUP k ON k.kl_code = j.c_case_status AND ( (j.c_app_type = 'NEW' AND k.kl_key = 'NEW_OTO_CASE_STATUS') OR (j.c_app_type = 'FLEET' AND k.kl_key = 'FLEET_CASE_STATUS') OR (j.c_app_type = 'USED' AND k.kl_key = 'USD_CASE_STATUS') OR (j.c_app_type = 'MPL' AND k.kl_key = 'MPL_CASE_STATUS') OR (j.c_app_type = 'FMCG' AND k.kl_key = 'FMCG_CASE_STATUS') ) WHERE j.c_id = '8042' (0.0007)"
+      - generic [ref=f61e431] [cursor=pointer]: Show Details
+      - separator [ref=f61e432]
+    - generic [ref=f61e433]:
+      - text: "[2026-07-28T15:30:18.195605+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TOT_PH') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e434] [cursor=pointer]: Show Details
+      - separator [ref=f61e435]
+    - generic [ref=f61e436]:
+      - text: "[2026-07-28T15:30:18.196715+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(SUM(JF_PRINCIPAL_AMT), 0), 2) FROM JFACILITY WHERE JF_C_ID = '8042' AND JF_DELETED = 'N' (0.001)"
+      - generic [ref=f61e437] [cursor=pointer]: Show Details
+      - separator [ref=f61e438]
+    - generic [ref=f61e439]:
+      - text: "[2026-07-28T15:30:18.197266+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TOT_INSTALLMENTS') (1=>'LOAN') ] (0.0004)"
+      - generic [ref=f61e440] [cursor=pointer]: Show Details
+      - separator [ref=f61e441]
+    - generic [ref=f61e442]:
+      - text: "[2026-07-28T15:30:18.198061+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(SUM(NVL(JF_REG_INST, 0)), 0), 2) FROM JFACILITY WHERE JF_C_ID = '8042' (0.0007)"
+      - generic [ref=f61e443] [cursor=pointer]: Show Details
+      - separator [ref=f61e444]
+    - generic [ref=f61e445]:
+      - text: "[2026-07-28T15:30:18.198674+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TOT_DP') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e446] [cursor=pointer]: Show Details
+      - separator [ref=f61e447]
+    - generic [ref=f61e448]:
+      - text: "[2026-07-28T15:30:18.201304+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(( SELECT SUM(NVL(obj.OBJ_DOWNPAYMENT_AMOUNT, 0)) + SUM(NVL(addi.total_downpayment_obja, 0)) FROM JFACILITY jf LEFT JOIN JFACILITY_COLLATERAL jfc ON jf.JF_ID = jfc.JFC_JF_ID LEFT JOIN JCOLLATERAL jcol ON jcol.JC_ID = jfc.JFC_JC_ID LEFT JOIN JMASTER_OBJECT mo ON mo.MOBJ_ID = jcol.JC_MOBJ_ID LEFT JOIN JOBJECT obj ON obj.OBJ_MOBJ_ID = mo.MOBJ_ID LEFT JOIN ( SELECT OBJA_OBJ_ID, SUM(NVL(OBJA_DOWNPAYMENT, 0)) AS total_downpayment_obja FROM JOBJECT_ADDITIONAL GROUP BY OBJA_OBJ_ID ) addi ON addi.OBJA_OBJ_ID = obj.OBJ_ID WHERE jf.JF_C_ID = '8042' AND jf.JF_DELETED = 'N' AND jcol.JC_DELETED = 'N' ), 0), 2) FROM DUAL (0.0025)"
+      - generic [ref=f61e449] [cursor=pointer]: Show Details
+      - separator [ref=f61e450]
+    - generic [ref=f61e451]:
+      - text: "[2026-07-28T15:30:18.201980+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TOT_CREDIT') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e452] [cursor=pointer]: Show Details
+      - separator [ref=f61e453]
+    - generic [ref=f61e454]:
+      - text: "[2026-07-28T15:30:18.204173+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(( SELECT SUM(NVL(jff_admin.JFF_CREDIT_COST, 0)) + SUM(NVL(jff_prov.JFF_CREDIT_COST, 0)) FROM JFACILITY jf LEFT JOIN JFACILITY_FEE jff_admin ON jff_admin.JFF_JF_ID = jf.JF_ID AND jff_admin.JFF_COST_TYPE = '01' LEFT JOIN JFACILITY_FEE jff_prov ON jff_prov.JFF_JF_ID = jf.JF_ID AND jff_prov.JFF_COST_TYPE = '02' WHERE jf.JF_C_ID = '8042' AND jf.JF_DELETED = 'N' ), 0), 2) FROM DUAL (0.0021)"
+      - generic [ref=f61e455] [cursor=pointer]: Show Details
+      - separator [ref=f61e456]
+    - generic [ref=f61e457]:
+      - text: "[2026-07-28T15:30:18.205015+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TOT_ADMIN') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e458] [cursor=pointer]: Show Details
+      - separator [ref=f61e459]
+    - generic [ref=f61e460]:
+      - text: "[2026-07-28T15:30:18.206871+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(( SELECT SUM(NVL(jff.JFF_CASH_COST, 0)) + SUM(NVL(jff.JFF_CREDIT_COST, 0)) FROM JFACILITY jf LEFT JOIN JFACILITY_FEE jff ON jff.JFF_JF_ID = jf.JF_ID AND jff.JFF_COST_TYPE = '01' WHERE jf.JF_C_ID = '8042' AND jf.JF_DELETED = 'N' ), 0), 2) FROM DUAL (0.0017)"
+      - generic [ref=f61e461] [cursor=pointer]: Show Details
+      - separator [ref=f61e462]
+    - generic [ref=f61e463]:
+      - text: "[2026-07-28T15:30:18.207700+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'TOT_INSURANCE') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e464] [cursor=pointer]: Show Details
+      - separator [ref=f61e465]
+    - generic [ref=f61e466]:
+      - text: "[2026-07-28T15:30:18.208804+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(CASE COUNT(1) WHEN 0 THEN 0 ELSE SUM(NVL(IN_CREDIT_TOTAL, 0)) + SUM(NVL(IN_CASH_TOTAL, 0)) END, 2) FROM JINSURANCE WHERE IN_C_ID = '8042' (0.001)"
+      - generic [ref=f61e467] [cursor=pointer]: Show Details
+      - separator [ref=f61e468]
+    - generic [ref=f61e469]:
+      - text: "[2026-07-28T15:30:18.209458+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'ISPREAPPROVE') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e470] [cursor=pointer]: Show Details
+      - separator [ref=f61e471]
+    - generic [ref=f61e472]:
+      - text: "[2026-07-28T15:30:18.210649+08:00] SYSTEM DEBUG: (oci8): SELECT CTHIRD_PARTY_VALUE1 FROM JCASE_THIRDPARTY_SUMMARY jts WHERE jts.CTHIRD_PARTY_STEPCAT IN ('LOAN_IDE1_NW_ATO_CHK_PRE_APPD_FRM_BRMS','LOAN_IDE1_USED_ATO_CHK_PRE_APPD_FRM_BRMS', 'LOAN_IDE_1_MPL_CHK_PRE_APPD_FRM_BRMS') AND CTHIRD_PARTY_CHANNEL ='BRMS' AND CTHIRD_PARTY_CASE_ID = '8042' AND ROWNUM=1 (0.0011)"
+      - generic [ref=f61e473] [cursor=pointer]: Show Details
+      - separator [ref=f61e474]
+    - generic [ref=f61e475]:
+      - text: "[2026-07-28T15:30:18.211330+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_GRADING') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e476] [cursor=pointer]: Show Details
+      - separator [ref=f61e477]
+    - generic [ref=f61e478]:
+      - text: "[2026-07-28T15:30:18.212044+08:00] SYSTEM DEBUG: (oci8): SELECT NVL(C_CUSTOMER_GRADING, 'N/A') FROM JCASE WHERE C_ID = '8042' (0.0006)"
+      - generic [ref=f61e479] [cursor=pointer]: Show Details
+      - separator [ref=f61e480]
+    - generic [ref=f61e481]:
+      - text: "[2026-07-28T15:30:18.212652+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_GRADING') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e482] [cursor=pointer]: Show Details
+      - separator [ref=f61e483]
+    - generic [ref=f61e484]:
+      - text: "[2026-07-28T15:30:18.213144+08:00] SYSTEM DEBUG: (oci8): SELECT NVL(C_CUSTOMER_GRADING, 'N/A') FROM JCASE WHERE C_ID = '8042' (0.0004)"
+      - generic [ref=f61e485] [cursor=pointer]: Show Details
+      - separator [ref=f61e486]
+    - generic [ref=f61e487]:
+      - text: "[2026-07-28T15:30:18.213675+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_GRADING') (1=>'LOAN') ] (0.0004)"
+      - generic [ref=f61e488] [cursor=pointer]: Show Details
+      - separator [ref=f61e489]
+    - generic [ref=f61e490]:
+      - text: "[2026-07-28T15:30:18.214211+08:00] SYSTEM DEBUG: (oci8): SELECT NVL(C_CUSTOMER_GRADING, 'N/A') FROM JCASE WHERE C_ID = '8042' (0.0004)"
+      - generic [ref=f61e491] [cursor=pointer]: Show Details
+      - separator [ref=f61e492]
+    - generic [ref=f61e493]:
+      - text: "[2026-07-28T15:30:18.214871+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_PHMAX') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e494] [cursor=pointer]: Show Details
+      - separator [ref=f61e495]
+    - generic [ref=f61e496]:
+      - text: "[2026-07-28T15:30:18.216040+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(JINTCRLME_PH_MAX, '0')) FROM JROLE JOIN ( SELECT JINTCRLME_CASE_ID, JINTCRLME_CIF_ID, JINTCRLME_PH_MAX, JINTCRLME_CAPACITY_LIMIT_NASABAH, ROW_NUMBER() OVER ( PARTITION BY JINTCRLME_CIF_ID ORDER BY JINTCRLME_RESPONSE_DATE DESC ) AS RN FROM JINTEGRATION_CREDITCHECK_LME) ON JINTCRLME_CASE_ID = R_CASE_ID AND JINTCRLME_CIF_ID = R_CIF_ID AND RN = 1 WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' (0.0011)"
+      - generic [ref=f61e497] [cursor=pointer]: Show Details
+      - separator [ref=f61e498]
+    - generic [ref=f61e499]:
+      - text: "[2026-07-28T15:30:18.216786+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_PHMAX') (1=>'LOAN') ] (0.0006)"
+      - generic [ref=f61e500] [cursor=pointer]: Show Details
+      - separator [ref=f61e501]
+    - generic [ref=f61e502]:
+      - text: "[2026-07-28T15:30:18.217435+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(JINTCRLME_PH_MAX, '0')) FROM JROLE JOIN ( SELECT JINTCRLME_CASE_ID, JINTCRLME_CIF_ID, JINTCRLME_PH_MAX, JINTCRLME_CAPACITY_LIMIT_NASABAH, ROW_NUMBER() OVER ( PARTITION BY JINTCRLME_CIF_ID ORDER BY JINTCRLME_RESPONSE_DATE DESC ) AS RN FROM JINTEGRATION_CREDITCHECK_LME) ON JINTCRLME_CASE_ID = R_CASE_ID AND JINTCRLME_CIF_ID = R_CIF_ID AND RN = 1 WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' (0.0005)"
+      - generic [ref=f61e503] [cursor=pointer]: Show Details
+      - separator [ref=f61e504]
+    - generic [ref=f61e505]:
+      - text: "[2026-07-28T15:30:18.218081+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_PHMAX') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e506] [cursor=pointer]: Show Details
+      - separator [ref=f61e507]
+    - generic [ref=f61e508]:
+      - text: "[2026-07-28T15:30:18.218889+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(JINTCRLME_PH_MAX, '0')) FROM JROLE JOIN ( SELECT JINTCRLME_CASE_ID, JINTCRLME_CIF_ID, JINTCRLME_PH_MAX, JINTCRLME_CAPACITY_LIMIT_NASABAH, ROW_NUMBER() OVER ( PARTITION BY JINTCRLME_CIF_ID ORDER BY JINTCRLME_RESPONSE_DATE DESC ) AS RN FROM JINTEGRATION_CREDITCHECK_LME) ON JINTCRLME_CASE_ID = R_CASE_ID AND JINTCRLME_CIF_ID = R_CIF_ID AND RN = 1 WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' (0.0007)"
+      - generic [ref=f61e509] [cursor=pointer]: Show Details
+      - separator [ref=f61e510]
+    - generic [ref=f61e511]:
+      - text: "[2026-07-28T15:30:18.219500+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_INSTALLMENTMAX') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e512] [cursor=pointer]: Show Details
+      - separator [ref=f61e513]
+    - generic [ref=f61e514]:
+      - text: "[2026-07-28T15:30:18.220582+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(JINTCRLME_CAPACITY_LIMIT_NASABAH, '0')) FROM JROLE JOIN ( SELECT JINTCRLME_CASE_ID, JINTCRLME_CIF_ID, JINTCRLME_PH_MAX, JINTCRLME_CAPACITY_LIMIT_NASABAH, ROW_NUMBER() OVER ( PARTITION BY JINTCRLME_CIF_ID ORDER BY JINTCRLME_RESPONSE_DATE DESC ) AS RN FROM JINTEGRATION_CREDITCHECK_LME) ON JINTCRLME_CASE_ID = R_CASE_ID AND JINTCRLME_CIF_ID = R_CIF_ID AND RN = 1 WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' (0.001)"
+      - generic [ref=f61e515] [cursor=pointer]: Show Details
+      - separator [ref=f61e516]
+    - generic [ref=f61e517]:
+      - text: "[2026-07-28T15:30:18.221246+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_INSTALLMENTMAX') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e518] [cursor=pointer]: Show Details
+      - separator [ref=f61e519]
+    - generic [ref=f61e520]:
+      - text: "[2026-07-28T15:30:18.222038+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(JINTCRLME_CAPACITY_LIMIT_NASABAH, '0')) FROM JROLE JOIN ( SELECT JINTCRLME_CASE_ID, JINTCRLME_CIF_ID, JINTCRLME_PH_MAX, JINTCRLME_CAPACITY_LIMIT_NASABAH, ROW_NUMBER() OVER ( PARTITION BY JINTCRLME_CIF_ID ORDER BY JINTCRLME_RESPONSE_DATE DESC ) AS RN FROM JINTEGRATION_CREDITCHECK_LME) ON JINTCRLME_CASE_ID = R_CASE_ID AND JINTCRLME_CIF_ID = R_CIF_ID AND RN = 1 WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' (0.0007)"
+      - generic [ref=f61e521] [cursor=pointer]: Show Details
+      - separator [ref=f61e522]
+    - generic [ref=f61e523]:
+      - text: "[2026-07-28T15:30:18.222706+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'INT_INSTALLMENTMAX') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e524] [cursor=pointer]: Show Details
+      - separator [ref=f61e525]
+    - generic [ref=f61e526]:
+      - text: "[2026-07-28T15:30:18.223381+08:00] SYSTEM DEBUG: (oci8): SELECT CONVERT_RP(NVL(JINTCRLME_CAPACITY_LIMIT_NASABAH, '0')) FROM JROLE JOIN ( SELECT JINTCRLME_CASE_ID, JINTCRLME_CIF_ID, JINTCRLME_PH_MAX, JINTCRLME_CAPACITY_LIMIT_NASABAH, ROW_NUMBER() OVER ( PARTITION BY JINTCRLME_CIF_ID ORDER BY JINTCRLME_RESPONSE_DATE DESC ) AS RN FROM JINTEGRATION_CREDITCHECK_LME) ON JINTCRLME_CASE_ID = R_CASE_ID AND JINTCRLME_CIF_ID = R_CIF_ID AND RN = 1 WHERE R_ROLE = 'BORR' AND R_CASE_ID = '8042' (0.0006)"
+      - generic [ref=f61e527] [cursor=pointer]: Show Details
+      - separator [ref=f61e528]
+    - generic [ref=f61e529]:
+      - text: "[2026-07-28T15:30:18.224014+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'APP_CREATED_DT') (1=>'LOAN') ] (0.0005)"
+      - generic [ref=f61e530] [cursor=pointer]: Show Details
+      - separator [ref=f61e531]
+    - generic [ref=f61e532]:
+      - text: "[2026-07-28T15:30:18.224898+08:00] SYSTEM DEBUG: (oci8): SELECT TO_CHAR(C_CREATED_DT, 'YYYY-MM-DD') AS C_CREATED_DT FROM JCASE WHERE C_ID = '8042' (0.0008)"
+      - generic [ref=f61e533] [cursor=pointer]: Show Details
+      - separator [ref=f61e534]
+    - generic [ref=f61e535]:
+      - text: "[2026-07-28T15:30:18.225713+08:00] SYSTEM DEBUG: (oci8): select u_sql from KBUFO where u_name=:0 and (u_bacode ='ALL' or u_bacode=:1) order by u_bacode desc [ (0=>'CHK_BRMS_RSLT') (1=>'LOAN') ] (0.0007)"
+      - generic [ref=f61e536] [cursor=pointer]: Show Details
+      - separator [ref=f61e537]
+    - generic [ref=f61e538]:
+      - text: "[2026-07-28T15:30:18.226672+08:00] SYSTEM DEBUG: (oci8): SELECT CASE WHEN b.JINTBRMS_STAGE_CODE = 'PRE_SCREENING' THEN CASE WHEN UPPER(NVL(b.JINTBRMS_BLACKLIST_CATEGORY, 'NON_BL')) IN ('NON_BL', 'NBL', 'NON BLACKLIST', 'NON_BLACKLIST') THEN 'Meet Criteria' WHEN UPPER(NVL(b.JINTBRMS_BLACKLIST_CATEGORY, 'NON_BL')) IN ('BL', 'BLACKLIST') THEN 'Not Meet Criteria' WHEN UPPER(NVL(b.JINTBRMS_BLACKLIST_CATEGORY, 'NON_BL')) IN ('50:50', 'TER_BL', 'M_BL', 'TERINDIKASI BLACKLIST (50:50)') THEN '50:50' ELSE b.JINTBRMS_BLACKLIST_CATEGORY END WHEN b.JINTBRMS_STAGE_CODE = 'IDE' THEN CASE WHEN NVL(b.JINTBRMS_INSTANT_APPROVAL_FLAG, 'N') = 'Y' THEN 'Preapproved' ELSE 'Non Preapproved' END WHEN b.JINTBRMS_STAGE_CODE = 'IDE2' THEN CASE WHEN NVL(b.JINTBRMS_AUTOREJECT_FLAG, 'N') = 'Y' THEN 'Not Instant / Regular' ELSE 'Instant Approver' END END AS BRMS_RESULT_LABEL FROM JINTEGRATION_BRMS b WHERE b.JINTBRMS_CASE_ID = '8042' AND b.JINTBRMS_ACTIVE_FLAG = 'Y' (0.0008)"
+      - generic [ref=f61e539] [cursor=pointer]: Show Details
+      - separator [ref=f61e540]
+    - generic [ref=f61e541]:
+      - text: "[2026-07-28T15:30:18.228294+08:00] SYSTEM DEBUG: (oci8): select count(*) from jrelieve_period where rp_reliever = :0 and rp_user = :1 and trunc(sysdate) between rp_start_dt and rp_end_dt and rp_is_cancel <> 'Y' [ (0=>'10047641') (1=>'10047641') ] (0.0011)"
+      - generic [ref=f61e542] [cursor=pointer]: Show Details
+      - separator [ref=f61e543]
+    - generic [ref=f61e544]:
+      - generic [ref=f61e545]:
+        - generic [ref=f61e546]:
+          - link [ref=f61e547] [cursor=pointer]:
+            - /url: ./?_in_=1
+          - generic [ref=f61e549]:
+            - generic [ref=f61e550]: EH
+            - generic [ref=f61e551]:
+              - heading "ERLING HANSEN" [level=4] [ref=f61e552]
+              - generic [ref=f61e553]: "Task: Input Spouse / Guarantor Data"
+          - generic [ref=f61e555] [cursor=pointer]:
+            - generic [ref=f61e556]: Application No
+            - generic [ref=f61e557]: "0000265809003938"
+          - generic [ref=f61e559] [cursor=pointer]:
+            - generic [ref=f61e560]: Case ID
+            - generic [ref=f61e561]: "8042"
+          - generic [ref=f61e563] [cursor=pointer]:
+            - generic [ref=f61e564]: Contract No
+            - generic [ref=f61e565]: "-"
+          - generic [ref=f61e567] [cursor=pointer]:
+            - generic [ref=f61e568]: OID
+            - generic [ref=f61e569]: "44359214237046"
+        - generic [ref=f61e570]: Step Initiated on 28 Jul 2026
+      - generic [ref=f61e573]:
+        - generic [ref=f61e574]:
+          - generic [ref=f61e575]: 
+          - generic [ref=f61e577]: Dedup
+        - generic [ref=f61e579]:
+          - generic [ref=f61e580]: "2"
+          - generic [ref=f61e581]: Pre-Screening
+        - generic [ref=f61e583]:
+          - generic [ref=f61e584]: "3"
+          - generic [ref=f61e585]: IDE 1
+        - generic [ref=f61e587]:
+          - generic [ref=f61e588]: "4"
+          - generic [ref=f61e589]: IDE 2
+        - generic [ref=f61e591] [cursor=pointer]:
+          - generic [ref=f61e592]: 2 Steps Ahead
+          - text:  
+    - generic [ref=f61e594]:
+      - generic [ref=f61e595]:
+        - generic [ref=f61e596]: "Peringatan: Alamat domisili peminjam tidak memiliki koordinat GPS. Harap perbarui lokasi peta."
+        - generic [ref=f61e603]:
+          - generic [ref=f61e604]:
+            - generic [ref=f61e605] [cursor=pointer]: Data Konsumen
+            - generic [ref=f61e607] [cursor=pointer]: BRMS Result
+            - generic [ref=f61e609] [cursor=pointer]: Checklist
+            - generic [ref=f61e611] [cursor=pointer]: Credit Check
+            - generic [ref=f61e613] [cursor=pointer]: Informasi Tambahan
+            - generic [ref=f61e615] [cursor=pointer]: History
+          - iframe [ref=f61e619]:
+            - generic [ref=f62e1]:
+              - generic [ref=f62e2]:
+                - text: "[2026-07-28T15:30:19.753334+08:00] SYSTEM DEBUG: (oci8): insert into LENS_LOGURL (USERID,URL,REMOTE_IP, SESSION_ID,CREATED_DATE,SERVER_IP) values (:0,:1,:2,:3,TO_DATE('2026-07-28 15:30:19','RRRR-MM-DD, HH24:MI:SS'),:4) [ (0=>'10047641') (1=>'/los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1&') (2=>'127.0.0.6') (3=>'kvjv89tiivkig4hs5nd49vqpmd0.75098700 1785223819') (4=>'borneo-dev-apps-ocp.adira.co.id') ] (0.0021)"
+                - generic [ref=f62e3] [cursor=pointer]: Show Details
+                - separator [ref=f62e4]
+              - generic [ref=f62e5]:
+                - text: "[2026-07-28T15:30:19.753974+08:00] SYSTEM DEBUG: (oci8): begin SESSIONS.set_userid(:0); end; [ (0=>'10047641') ] (0.0005)"
+                - generic [ref=f62e6] [cursor=pointer]: Show Details
+                - separator [ref=f62e7]
+              - generic [ref=f62e8]:
+                - text: "[2026-07-28T15:30:19.758099+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.0005)"
+                - generic [ref=f62e9] [cursor=pointer]: Show Details
+                - separator [ref=f62e10]
+              - generic [ref=f62e11]: "(COMP)UIComp in /app/www/html/los/component/UIComp/src/UIComp.php on line 630 says:'Resource include error for jphplensDate of type js: Resource not found!'"
+              - generic [ref=f62e12]:
+                - text: "[2026-07-28T15:30:19.765116+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'sid=kvjv89tiivkig4hs5nd49vqpmd file=_HSTY.tab.imp.php h=Y grant=Y cid=8042 ro=0') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1') (5=>'/los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1&') ] (0.0018)"
+                - generic [ref=f62e13] [cursor=pointer]: Show Details
+                - separator [ref=f62e14]
+              - generic [ref=f62e15]:
+                - text: "[2026-07-28T15:30:19.766601+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'SET-GRANT sid=kvjv89tiivkig4hs5nd49vqpmd file=_HSTY.tab.imp.php') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1') (5=>'/los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1&') ] (0.0013)"
+                - generic [ref=f62e16] [cursor=pointer]: Show Details
+                - separator [ref=f62e17]
+              - generic [ref=f62e18]:
+                - text: "[2026-07-28T15:30:19.768052+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'sid=kvjv89tiivkig4hs5nd49vqpmd file=_HSTY.tab.imp.php h=Y grant=Y cid=8042 ro=0') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1') (5=>'/los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1&') ] (0.0012)"
+                - generic [ref=f62e19] [cursor=pointer]: Show Details
+                - separator [ref=f62e20]
+              - generic [ref=f62e21]:
+                - text: "[2026-07-28T15:30:19.769572+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'SET-GRANT sid=kvjv89tiivkig4hs5nd49vqpmd file=_HSTY.tab.imp.php') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1') (5=>'/los/z/Cases/_HSTY.tab.imp.php?readonly=0&id=8042&h=1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089&reset=1&') ] (0.0014)"
+                - generic [ref=f62e22] [cursor=pointer]: Show Details
+                - separator [ref=f62e23]
+              - generic [ref=f62e24]:
+                - text: "[2026-07-28T15:30:19.829935+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM user_tables WHERE table_name = :0 [ (0=>'KBCONTRACT_SEQ') ] (0.0013)"
+                - generic [ref=f62e25] [cursor=pointer]: Show Details
+                - separator [ref=f62e26]
+              - generic [ref=f62e27]:
+                - text: "[2026-07-28T15:30:19.833238+08:00] SYSTEM DEBUG: (oci8): SELECT TAB_SEQ, TAB_PAGE, TAB_NAME, TAB_CODE FROM KBCASETABS WHERE TAB_MENU = 'NEWAPP' AND TAB_VISIBLE = 'Y' ORDER BY TAB_SEQ (0.0012)"
+                - generic [ref=f62e28] [cursor=pointer]: Show Details
+                - separator [ref=f62e29]
+              - generic [ref=f62e30]:
+                - text: "[2026-07-28T15:30:19.841138+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0006)"
+                - generic [ref=f62e31] [cursor=pointer]: Show Details
+                - separator [ref=f62e32]
+              - generic [ref=f62e33]:
+                - text: "[2026-07-28T15:30:19.842070+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+                - generic [ref=f62e34] [cursor=pointer]: Show Details
+                - separator [ref=f62e35]
+              - generic [ref=f62e36]:
+                - text: "[2026-07-28T15:30:19.843009+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0004)"
+                - generic [ref=f62e37] [cursor=pointer]: Show Details
+                - separator [ref=f62e38]
+              - generic [ref=f62e39]:
+                - text: "[2026-07-28T15:30:19.847491+08:00] SYSTEM DEBUG: (oci8): SELECT JENISNASABAH FROM JAPPCREATION WHERE AC_USERID = :0 AND AC_ISACTIVE = 'Y' [ (0=>'10047641') ] (0.0018)"
+                - generic [ref=f62e40] [cursor=pointer]: Show Details
+                - separator [ref=f62e41]
+              - generic [ref=f62e42]:
+                - text: "[2026-07-28T15:30:19.848212+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0004)"
+                - generic [ref=f62e43] [cursor=pointer]: Show Details
+                - separator [ref=f62e44]
+              - generic [ref=f62e45]:
+                - text: "[2026-07-28T15:30:19.848795+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+                - generic [ref=f62e46] [cursor=pointer]: Show Details
+                - separator [ref=f62e47]
+              - generic [ref=f62e48]:
+                - text: "[2026-07-28T15:30:19.849325+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0003)"
+                - generic [ref=f62e49] [cursor=pointer]: Show Details
+                - separator [ref=f62e50]
+              - generic [ref=f62e51]:
+                - text: "[2026-07-28T15:30:19.850325+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0004)"
+                - generic [ref=f62e52] [cursor=pointer]: Show Details
+                - separator [ref=f62e53]
+              - generic [ref=f62e54]:
+                - text: "[2026-07-28T15:30:19.853356+08:00] SYSTEM DEBUG: (oci8): select C_APP_TYPE from JCASE where C_ID = :0 [ (0=>'8042') ] (0.0006)"
+                - generic [ref=f62e55] [cursor=pointer]: Show Details
+                - separator [ref=f62e56]
+              - generic [ref=f62e57]:
+                - text: "[2026-07-28T15:30:19.856059+08:00] SYSTEM DEBUG: (oci8): SELECT TAB_SEQ, TAB_PAGE, TAB_NAME, TAB_CODE FROM KBCASETABS WHERE TAB_MENU = 'NEWAPP' AND TAB_VISIBLE = 'Y' ORDER BY TAB_SEQ (0.0009)"
+                - generic [ref=f62e58] [cursor=pointer]: Show Details
+                - separator [ref=f62e59]
+              - generic [ref=f62e60]:
+                - text: "[2026-07-28T15:30:19.856825+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0004)"
+                - generic [ref=f62e61] [cursor=pointer]: Show Details
+                - separator [ref=f62e62]
+              - generic [ref=f62e63]:
+                - text: "[2026-07-28T15:30:19.857384+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+                - generic [ref=f62e64] [cursor=pointer]: Show Details
+                - separator [ref=f62e65]
+              - generic [ref=f62e66]:
+                - text: "[2026-07-28T15:30:19.858015+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0004)"
+                - generic [ref=f62e67] [cursor=pointer]: Show Details
+                - separator [ref=f62e68]
+              - generic [ref=f62e69]:
+                - text: "[2026-07-28T15:30:19.859982+08:00] SYSTEM DEBUG: (oci8): SELECT JENISNASABAH FROM JAPPCREATION WHERE AC_USERID = :0 AND AC_ISACTIVE = 'Y' [ (0=>'10047641') ] (0.0018)"
+                - generic [ref=f62e70] [cursor=pointer]: Show Details
+                - separator [ref=f62e71]
+              - generic [ref=f62e72]:
+                - text: "[2026-07-28T15:30:19.860776+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0005)"
+                - generic [ref=f62e73] [cursor=pointer]: Show Details
+                - separator [ref=f62e74]
+              - generic [ref=f62e75]:
+                - text: "[2026-07-28T15:30:19.861571+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0006)"
+                - generic [ref=f62e76] [cursor=pointer]: Show Details
+                - separator [ref=f62e77]
+              - generic [ref=f62e78]:
+                - text: "[2026-07-28T15:30:19.862403+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0006)"
+                - generic [ref=f62e79] [cursor=pointer]: Show Details
+                - separator [ref=f62e80]
+              - generic [ref=f62e81]:
+                - text: "[2026-07-28T15:30:19.863067+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0004)"
+                - generic [ref=f62e82] [cursor=pointer]: Show Details
+                - separator [ref=f62e83]
+              - generic [ref=f62e84]:
+                - text: "[2026-07-28T15:30:19.868459+08:00] SYSTEM DEBUG: (oci8): SELECT jq.*, kbq.*, FLOOR(JDATE_DIFF( Q_TIMESTAMP,sysdate,'D')) PASTDAYS,to_char(Q_TIMESTAMP,'DD Mon YYYY') STARTDT, S_WORKLIST_POOL FROM JQUEUE jq LEFT JOIN KBQTYPE kbq ON Q_TYPE = QU_CODE join kbstep on s_stepcat = qu_stepcat and S_BACODE = qu_BACODE and s_stagecat = qu_stagecat WHERE Q_CASEKEY = :0 order by Q_TIMESTAMP desc [ (0=>'8042') ] (0.0033)"
+                - generic [ref=f62e85] [cursor=pointer]: Show Details
+                - separator [ref=f62e86]
+              - generic [ref=f62e87]:
+                - text: "[2026-07-28T15:30:19.871644+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.001)"
+                - generic [ref=f62e88] [cursor=pointer]: Show Details
+                - separator [ref=f62e89]
+              - generic [ref=f62e90]:
+                - text: "[2026-07-28T15:30:19.872264+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+                - generic [ref=f62e91] [cursor=pointer]: Show Details
+                - separator [ref=f62e92]
+              - generic [ref=f62e93]:
+                - text: "[2026-07-28T15:30:19.872878+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0004)"
+                - generic [ref=f62e94] [cursor=pointer]: Show Details
+                - separator [ref=f62e95]
+              - generic [ref=f62e96]:
+                - text: "[2026-07-28T15:30:19.876896+08:00] SYSTEM DEBUG: (oci8): Select DEF_VAL from JDEFAULTS where DEF_KEY = :0 and DEF_USER = :1 [ (0=>'DEBUGLEVEL') (1=>'*SYSTEM') ] (0.0007)"
+                - generic [ref=f62e97] [cursor=pointer]: Show Details
+                - separator [ref=f62e98]
+              - generic [ref=f62e99]:
+                - text: "[2026-07-28T15:30:19.877312+08:00] SYSTEM DEBUG: GET ( [readonly] => 0 [id] => 8042 [h] => 1785223818.7e3f19eb9476328b6d3b310e0073e40510f9fb2b21dc897f4648e307e716f089 [reset] => 1 ) State: VIEW, id=historyFleet, debug=1 (phpLens: 9.15.5 d: 0.02 adodb: 5.5)"
+                - generic [ref=f62e100] [cursor=pointer]: Show Details
+                - separator [ref=f62e101]
+              - generic [ref=f62e102]:
+                - text: "[2026-07-28T15:30:20.141043+08:00] SYSTEM DEBUG: (oci8): select * from (SELECT /*+FIRST_ROWs *//* lensid(historyFleet) /los/z/Cases/_HSTY.tab.imp.php */ JDIARY.* , (case when JDIARY.D_CAT3 = 'DATA_CRRN' and JDIARY.D_TEXT = 'Move to <b>Go to Data Correction</b>' then ( select RMK_REMARKS from ( select JREMARKS.RMK_REMARKS from JDIARY APPROVAL_DIARY join JREMARKS on JREMARKS.RMK_REF_ID = APPROVAL_DIARY.D_CASEKEY and JREMARKS.RMK_STAGECAT = APPROVAL_DIARY.D_CAT2 and JREMARKS.RMK_STEPCAT = APPROVAL_DIARY.D_CAT3 and JREMARKS.RMK_CREATED_DT <= APPROVAL_DIARY.D_TIMESTAMP where APPROVAL_DIARY.D_CASEKEY = JDIARY.D_CASEKEY and APPROVAL_DIARY.D_TIMESTAMP <= JDIARY.D_TIMESTAMP and APPROVAL_DIARY.D_CAT2 = 'APPR_FLEET' and UPPER(NVL(APPROVAL_DIARY.D_TEXT, '')) LIKE '%RETURN TO MARKETING%' order BY APPROVAL_DIARY.D_TIMESTAMP desc, APPROVAL_DIARY.D_ID desc, JREMARKS.RMK_CREATED_DT desc, JREMARKS.RMK_ID desc ) where ROWNUM = 1 ) else ( select RMK_REMARKS from ( select RMK_REMARKS from JREMARKS where RMK_REF_ID = JDIARY.D_CASEKEY and RMK_STAGECAT = JDIARY.D_CAT2 and RMK_STEPCAT = JDIARY.D_CAT3 and RMK_CREATED_DT <= JDIARY.D_TIMESTAMP order BY RMK_CREATED_DT desc, RMK_ID desc ) where ROWNUM = 1 ) end) as RMK_REMARKS, JDIARY.D_USER || NVL2(RANKNAME,' - ' ||' ('|| RANKNAME ||')','' ) as FORMATTED_USER FROM JDIARY left join lens_users_orig on D_USER = lens_users_orig.USERID left join lens_rank on rankid = lens_users_orig.RANK WHERE D_CASEKEY=8042 and D_CAT1 in ('QUEUEDIARY', 'ASSIGN') AND ( D_CAT2 != 'APPR_FLEET' OR ( JDIARY.D_CAT3 = 'DATA_CRRN' and JDIARY.D_TEXT = 'Move to <b>Go to Data Correction</b>' ) ) ORDER BY D_ID desc) where rownum <= 11 (0.2634)"
+                - generic [ref=f62e103] [cursor=pointer]: Show Details
+                - separator [ref=f62e104]
+              - generic [ref=f62e107]:
+                - generic [ref=f62e108]:
+                  - strong [ref=f62e111]: History
+                  - link [ref=f62e117] [cursor=pointer]:
+                    - /url: _HSTY.tab.imp.php?phplens_historyFleet=to&lens_p1=1&LeNs#LensBM_CLNcf135d6a
+                  - generic [ref=f62e121]:
+                    - link [ref=f62e123] [cursor=pointer]:
+                      - /url: _HSTY.tab.imp.php?phplens_historyFleet=sortf&LeNs#LensBM_CLNcf135d6a
+                    - link [ref=f62e125] [cursor=pointer]:
+                      - /url: _HSTY.tab.imp.php?phplens_historyFleet=filter&LeNs#LensBM_CLNcf135d6a
+                - table [ref=f62e128]:
+                  - rowgroup [ref=f62e129]:
+                    - row [ref=f62e130]:
+                      - cell [ref=f62e131]:
+                        - table [ref=f62e133]:
+                          - rowgroup [ref=f62e134]:
+                            - row [ref=f62e135]:
+                              - columnheader [ref=f62e136]
+                              - columnheader [ref=f62e137]:
+                                - link "Time" [ref=f62e138] [cursor=pointer]:
+                                  - /url: "?lens_historyFleet=sort&lens_p1=2.0.+&1178568022&LeNs#LensBM_CLNcf135d6a"
+                              - columnheader [ref=f62e139]:
+                                - link "Action" [ref=f62e140] [cursor=pointer]:
+                                  - /url: "?lens_historyFleet=sort&lens_p1=7.1.+&1178568022&LeNs#LensBM_CLNcf135d6a"
+                              - columnheader [ref=f62e141]:
+                                - link "User" [ref=f62e142] [cursor=pointer]:
+                                  - /url: "?lens_historyFleet=sort&lens_p1=25.2.+&1178568022&LeNs#LensBM_CLNcf135d6a"
+                              - columnheader "Remark" [ref=f62e143]
+                          - rowgroup [ref=f62e144]:
+                            - row [ref=f62e145]:
+                              - cell [ref=f62e146]:
+                                - link "1" [ref=f62e147] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=1LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e148]
+                              - cell "Move to Input Spouse / Guarantor Data" [ref=f62e149]
+                              - cell "*SYSTEM" [ref=f62e150]
+                              - cell [ref=f62e151]
+                            - row [ref=f62e152]:
+                              - cell [ref=f62e153]:
+                                - link "2" [ref=f62e154] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=2LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e155]
+                              - 'cell "Task Assignment Task : Assign Back To Case Owner From : Andi Irawan (10047641) of SALES SAMPIT (122452) To : Andi Irawan (10047641) of SALES SAMPIT (122452)" [ref=f62e156]'
+                              - cell "*SYSTEM" [ref=f62e157]
+                              - cell [ref=f62e158]
+                            - row [ref=f62e159]:
+                              - cell [ref=f62e160]:
+                                - link "3" [ref=f62e161] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=3LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e162]
+                              - cell "Move to Assign Back To Case Owner" [ref=f62e163]
+                              - cell "*SYSTEM" [ref=f62e164]
+                              - cell [ref=f62e165]
+                            - row [ref=f62e166]:
+                              - cell [ref=f62e167]:
+                                - link "4" [ref=f62e168] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=4LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e169]
+                              - 'cell "Task: Bind Doc to Checklist Decision:" [ref=f62e170]': "Task: Bind Doc to ChecklistDecision:"
+                              - cell "10047641 - (SO D)" [ref=f62e171]
+                              - cell [ref=f62e172]
+                            - row [ref=f62e173]:
+                              - cell [ref=f62e174]:
+                                - link "5" [ref=f62e175] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=5LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e176]
+                              - cell "Move to Bind Doc to Checklist" [ref=f62e177]
+                              - cell "*SYSTEM" [ref=f62e178]
+                              - cell [ref=f62e179]
+                            - row [ref=f62e180]:
+                              - cell [ref=f62e181]:
+                                - link "6" [ref=f62e182] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=6LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e183]
+                              - cell "Move to Checklist Dokumen Individu" [ref=f62e184]
+                              - cell "*SYSTEM" [ref=f62e185]
+                              - cell [ref=f62e186]
+                            - row [ref=f62e187]:
+                              - cell [ref=f62e188]:
+                                - link "7" [ref=f62e189] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=7LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:49" [ref=f62e190]
+                              - cell "Move to Doc Customer Type" [ref=f62e191]
+                              - cell "*SYSTEM" [ref=f62e192]
+                              - cell [ref=f62e193]
+                            - row [ref=f62e194]:
+                              - cell [ref=f62e195]:
+                                - link "8" [ref=f62e196] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=8LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:43" [ref=f62e197]
+                              - cell "Move to Update GR Dedup" [ref=f62e198]
+                              - cell "*SYSTEM" [ref=f62e199]
+                              - cell [ref=f62e200]
+                            - row [ref=f62e201]:
+                              - cell [ref=f62e202]:
+                                - link "9" [ref=f62e203] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=9LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:43" [ref=f62e204]
+                              - cell "Move to Pre Screening Case Status" [ref=f62e205]
+                              - cell "*SYSTEM" [ref=f62e206]
+                              - cell [ref=f62e207]
+                            - row [ref=f62e208]:
+                              - cell [ref=f62e209]:
+                                - link "10" [ref=f62e210] [cursor=pointer]:
+                                  - /url: "?lens_no_historyFleet=10LeNs#LensBM_CLNcf135d6a"
+                              - cell "28-Jul-2026 13:19:43" [ref=f62e211]
+                              - cell "Move to Update 3rd Party Checking Table" [ref=f62e212]
+                              - cell "*SYSTEM" [ref=f62e213]
+                              - cell [ref=f62e214]
+              - generic [ref=f62e215]:
+                - text: "[2026-07-28T15:30:20.146232+08:00] SYSTEM DEBUG: Applet: historyFleet SQL:0.2696 secs Map Fields:0.0006 secs Lookups:0.0000 secs Rendering:0.0025 secs Total:0.2727 secs"
+                - generic [ref=f62e216] [cursor=pointer]: Show Details
+                - separator [ref=f62e217]
+              - paragraph [ref=f62e218]:
+                - generic [ref=f62e219]: "0.522"
+        - paragraph [ref=f61e620]:
+          - generic [ref=f61e621]: "1.011"
+      - generic [ref=f61e622]:
+        - generic [ref=f61e623]:
+          - heading "Decisions" [level=6] [ref=f61e628]
+          - generic [ref=f61e632]:
+            - button "PROCEED" [ref=f61e633] [cursor=pointer]
+            - button "CANCEL" [ref=f61e636] [cursor=pointer]
+        - generic [ref=f61e639]:
+          - heading "Storyboard" [level=6] [ref=f61e644]
+          - list [ref=f61e649]:
+            - listitem [ref=f61e650]:
+              - generic [ref=f61e651]: Masukkan Informasi Pasangan
+            - listitem [ref=f61e654]:
+              - generic [ref=f61e655]: Unggah KTP Pasangan
+        - generic [ref=f61e658]:
+          - heading "Ad-hoc Actions" [level=6] [ref=f61e663]
+          - generic [ref=f61e667]:
+            - generic [ref=f61e668] [cursor=pointer]: Move to Cancelled List
+            - generic [ref=f61e671] [cursor=pointer]: Move to Rejected List
+        - generic [ref=f61e674]:
+          - heading "Insights" [level=6] [ref=f61e679]
+          - list [ref=f61e684]:
+            - listitem [ref=f61e685]:
+              - generic [ref=f61e686]:
+                - generic [ref=f61e687]: Status Customer
+                - generic [ref=f61e688]: New
+            - listitem [ref=f61e690]:
+              - generic [ref=f61e691]:
+                - generic [ref=f61e692]: Dedup
+                - generic [ref=f61e693]: Success
+            - listitem [ref=f61e695]:
+              - generic [ref=f61e696]:
+                - generic [ref=f61e697]: Dukcapil
+                - generic [ref=f61e698]: Match
+            - listitem [ref=f61e700]:
+              - generic [ref=f61e701]:
+                - generic [ref=f61e702]: Instinct
+                - generic [ref=f61e703]: Unknown
+            - listitem [ref=f61e705]:
+              - generic [ref=f61e706]:
+                - generic [ref=f61e707]: Case Status
+                - generic [ref=f61e708]: Unknown
+            - listitem [ref=f61e710]:
+              - generic [ref=f61e711]:
+                - generic [ref=f61e712]: Total PH
+                - generic [ref=f61e713]: Rp 0,00
+            - listitem [ref=f61e715]:
+              - generic [ref=f61e716]:
+                - generic [ref=f61e717]: Total Angsuran
+                - generic [ref=f61e718]: Rp 0,00
+            - listitem [ref=f61e720]:
+              - generic [ref=f61e721]:
+                - generic [ref=f61e722]: Total DP
+                - generic [ref=f61e723]: Rp 0,00
+            - listitem [ref=f61e725]:
+              - generic [ref=f61e726]:
+                - generic [ref=f61e727]: Total Biaya Kredit
+                - generic [ref=f61e728]: Rp 0,00
+            - listitem [ref=f61e730]:
+              - generic [ref=f61e731]:
+                - generic [ref=f61e732]: Total Biaya Admin
+                - generic [ref=f61e733]: Rp 0,00
+            - listitem [ref=f61e735]:
+              - generic [ref=f61e736]:
+                - generic [ref=f61e737]: Total Biaya Asuransi
+                - generic [ref=f61e738]: Rp 0,00
+            - listitem [ref=f61e740]:
+              - generic [ref=f61e741]:
+                - generic [ref=f61e742]: Rekomendasi Akhir (BRMS)
+                - generic [ref=f61e743]: Unknown
+            - listitem [ref=f61e745]:
+              - generic [ref=f61e746]:
+                - generic [ref=f61e747]: Grading
+                - generic [ref=f61e748]: N/A
+            - listitem [ref=f61e750]:
+              - generic [ref=f61e751]:
+                - generic [ref=f61e752]: Maksimum Pokok Hutang
+                - generic [ref=f61e753]: Unknown
+            - listitem [ref=f61e755]:
+              - generic [ref=f61e756]:
+                - generic [ref=f61e757]: Maksimum Angsuran
+                - generic [ref=f61e758]: Unknown
+            - listitem [ref=f61e760]:
+              - generic [ref=f61e761]:
+                - generic [ref=f61e762]: Tanggal Aplikasi
+                - generic [ref=f61e763]: 2026-07-28
+            - listitem [ref=f61e765]:
+              - generic [ref=f61e766]:
+                - generic [ref=f61e767]: Rekomendasi Awal (BRMS)
+                - generic [ref=f61e768]: Unknown

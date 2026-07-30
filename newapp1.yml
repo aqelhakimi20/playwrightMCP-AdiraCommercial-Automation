@@ -1,0 +1,380 @@
+- generic [ref=f65e1]:
+  - generic [ref=f65e2]:
+    - text: "[2026-07-28T15:34:11.889737+08:00] SYSTEM DEBUG: (oci8): insert into LENS_LOGURL (USERID,URL,REMOTE_IP, SESSION_ID,CREATED_DATE,SERVER_IP) values (:0,:1,:2,:3,TO_DATE('2026-07-28 15:34:11','RRRR-MM-DD, HH24:MI:SS'),:4) [ (0=>'10047641') (1=>'/los/z/NewApp/?_in_=1') (2=>'127.0.0.6') (3=>'kvjv89tiivkig4hs5nd49vqpmd0.88768000 1785224051') (4=>'borneo-dev-apps-ocp.adira.co.id') ] (0.0018)"
+    - generic [ref=f65e3] [cursor=pointer]: Show Details
+    - separator [ref=f65e4]
+  - generic [ref=f65e5]:
+    - text: "[2026-07-28T15:34:11.893609+08:00] SYSTEM DEBUG: (oci8): begin SESSIONS.set_userid(:0); end; [ (0=>'10047641') ] (0.0037)"
+    - generic [ref=f65e6] [cursor=pointer]: Show Details
+    - separator [ref=f65e7]
+  - generic [ref=f65e8]:
+    - text: "[2026-07-28T15:34:11.898375+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.0008)"
+    - generic [ref=f65e9] [cursor=pointer]: Show Details
+    - separator [ref=f65e10]
+  - generic [ref=f65e11]:
+    - text: "[2026-07-28T15:34:11.901131+08:00] SYSTEM DEBUG: (oci8): select dom_name, dom_title, dom_color, dom_icon, DOM_CAT from kbdomain where dom_visible='Y' order by dom_order (0.0011)"
+    - generic [ref=f65e12] [cursor=pointer]: Show Details
+    - separator [ref=f65e13]
+  - generic [ref=f65e14]:
+    - text: "[2026-07-28T15:34:11.903337+08:00] SYSTEM DEBUG: (oci8): select * from kbsubdomain where SDOM_VISIBLE='Y' order by SDOM_DOM_NAME, SDOM_ORDER (0.001)"
+    - generic [ref=f65e15] [cursor=pointer]: Show Details
+    - separator [ref=f65e16]
+  - generic [ref=f65e17]: "(COMP)UIComp in /app/www/html/los/component/UIComp/src/UIComp.php on line 630 says:'Resource include error for jphplensDate of type js: Resource not found!'"
+  - generic [ref=f65e18]:
+    - text: "[2026-07-28T15:34:11.906327+08:00] SYSTEM DEBUG: (oci8): SELECT LANG_CODE, LANG_NAME FROM KBLANG WHERE LANG_ACTIVE='Y' ORDER BY LANG_NAME (0.0007)"
+    - generic [ref=f65e19] [cursor=pointer]: Show Details
+    - separator [ref=f65e20]
+  - generic [ref=f65e21]:
+    - text: "[2026-07-28T15:34:11.916318+08:00] SYSTEM DEBUG: (oci8): select sso_client_key, sso_client_value from kbsso_client_config where sso_client_env = :0 [ (0=>'DEV') ] (0.0009)"
+    - generic [ref=f65e22] [cursor=pointer]: Show Details
+    - separator [ref=f65e23]
+  - banner [ref=f65e24]:
+    - generic [ref=f65e25]:
+      - generic [ref=f65e27]:
+        - link "Borneo LOS" [ref=f65e28] [cursor=pointer]:
+          - /url: /los/
+        - generic [ref=f65e32]:
+          - link [ref=f65e34] [cursor=pointer]:
+            - /url: /los/
+          - generic [ref=f65e36]:
+            - text: /
+            - link "New Application" [ref=f65e37] [cursor=pointer]:
+              - /url: "#"
+      - button "Search" [ref=f65e40] [cursor=pointer]:
+        - textbox "Navigate to"
+        - generic [ref=f65e42]:
+          - generic:
+            - generic: Ctrl
+            - generic: +
+            - generic: /
+      - generic [ref=f65e43]:
+        - link "JSSO" [ref=f65e45] [cursor=pointer]:
+          - /url: https://borneo-dev-apps-ocp.adira.co.id/jsso
+        - generic [ref=f65e50] [cursor=pointer]:
+          - generic [ref=f65e51]: AI
+          - generic [ref=f65e52]:
+            - generic [ref=f65e53]: Andi Irawan
+            - generic [ref=f65e54]: SO D
+  - navigation:
+    - list [ref=f65e56]:
+      - listitem:
+        - link [ref=f65e57] [cursor=pointer]:
+          - /url: /los/z/Home/?_in_=1
+      - listitem:
+        - link [ref=f65e59] [cursor=pointer]:
+          - /url: /los/z/CreditSim/?_in_=1
+        - link "Credit Simulation" [ref=f65e61] [cursor=pointer]:
+          - /url: /los/z/CreditSim/?_in_=1
+      - listitem:
+        - link [ref=f65e62] [cursor=pointer]:
+          - /url: /los/z/NewApp/?_in_=1
+        - link "New Application" [ref=f65e64] [cursor=pointer]:
+          - /url: /los/z/NewApp/?_in_=1
+      - listitem:
+        - link [ref=f65e65] [cursor=pointer]:
+          - /url: /los/z/LEADS/?_in_=1
+        - link "Leads" [ref=f65e67] [cursor=pointer]:
+          - /url: /los/z/LEADS/?_in_=1
+      - listitem:
+        - link [ref=f65e68] [cursor=pointer]:
+          - /url: /los/z/PLAFOND/?_in_=1
+        - link "Pengajuan Order" [ref=f65e70] [cursor=pointer]:
+          - /url: /los/z/PLAFOND/?_in_=1
+      - listitem:
+        - link [ref=f65e71] [cursor=pointer]:
+          - /url: /los/z/Cases/?_in_=1
+        - link "Cases" [ref=f65e73] [cursor=pointer]:
+          - /url: /los/z/Cases/?_in_=1
+      - listitem:
+        - link [ref=f65e74] [cursor=pointer]:
+          - /url: /los/z/MAS/?_in_=1
+        - link "Manual Assign Surveyor" [ref=f65e76] [cursor=pointer]:
+          - /url: /los/z/MAS/?_in_=1
+      - listitem:
+        - link [ref=f65e77] [cursor=pointer]:
+          - /url: /los/z/Reliever/?_in_=1
+        - link "Reliever" [ref=f65e79] [cursor=pointer]:
+          - /url: /los/z/Reliever/?_in_=1
+      - listitem
+    - list [ref=f65e83]:
+      - listitem [ref=f65e84]:
+        - link "Borneo LOS" [ref=f65e85] [cursor=pointer]:
+          - /url: /los/z/Home/?_in_=1
+      - listitem [ref=f65e89]:
+        - link "Credit Simulation" [ref=f65e90] [cursor=pointer]:
+          - /url: /los/z/CreditSim/?_in_=1
+      - listitem [ref=f65e93]:
+        - link "New Application" [ref=f65e94] [cursor=pointer]:
+          - /url: /los/z/NewApp/?_in_=1
+      - listitem [ref=f65e97]:
+        - link "Leads" [ref=f65e98] [cursor=pointer]:
+          - /url: /los/z/LEADS/?_in_=1
+      - listitem [ref=f65e101]:
+        - link "Pengajuan Order" [ref=f65e102] [cursor=pointer]:
+          - /url: /los/z/PLAFOND/?_in_=1
+      - listitem [ref=f65e105]:
+        - link "Cases" [ref=f65e106] [cursor=pointer]:
+          - /url: /los/z/Cases/?_in_=1
+      - listitem [ref=f65e109]:
+        - link "Manual Assign Surveyor" [ref=f65e110] [cursor=pointer]:
+          - /url: /los/z/MAS/?_in_=1
+      - listitem [ref=f65e113]:
+        - link "Reliever" [ref=f65e114] [cursor=pointer]:
+          - /url: /los/z/Reliever/?_in_=1
+      - listitem [ref=f65e117]:
+        - generic [ref=f65e118] [cursor=pointer]: Collapse navigation
+  - heading "(Uninitialised Slideover)" [level=2] [ref=f65e124]
+  - generic [ref=f65e127]:
+    - text: "[2026-07-28T15:34:11.920244+08:00] SYSTEM DEBUG: (oci8): SELECT DOM_NAME, DOM_TITLE, DOM_ICON FROM kbdomain WHERE DOM_VISIBLE='Y' ORDER BY DOM_ORDER (0.0019)"
+    - generic [ref=f65e128] [cursor=pointer]: Show Details
+    - separator [ref=f65e129]
+  - generic [ref=f65e130]:
+    - text: "[2026-07-28T15:34:11.921785+08:00] SYSTEM DEBUG: (oci8): SELECT SDOM_DOM_NAME, SDOM_TITLE, SDOM_FILENAME, SDOM_CODE FROM kbsubdomain WHERE SDOM_VISIBLE='Y' ORDER BY SDOM_DOM_NAME, SDOM_ORDER (0.0006)"
+    - generic [ref=f65e131] [cursor=pointer]: Show Details
+    - separator [ref=f65e132]
+  - generic [ref=f65e133]:
+    - text: "[2026-07-28T15:34:11.922550+08:00] SYSTEM DEBUG: (oci8): SELECT CTL_ID, CTL_PID, CTL_NAME, CTL_URL, CTL_DOMAIN FROM KBTREECTL WHERE CTL_VISIBLE = 'Y' (0.0006)"
+    - generic [ref=f65e134] [cursor=pointer]: Show Details
+    - separator [ref=f65e135]
+  - generic [ref=f65e136]:
+    - text: "[2026-07-28T15:34:11.928977+08:00] SYSTEM DEBUG: (oci8): SELECT LANG_CODE, LANG_NAME FROM KBLANG WHERE LANG_ACTIVE='Y' ORDER BY LANG_NAME (0.0005)"
+    - generic [ref=f65e137] [cursor=pointer]: Show Details
+    - separator [ref=f65e138]
+  - generic [ref=f65e139]:
+    - text: "[2026-07-28T15:34:11.929839+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.0004)"
+    - generic [ref=f65e140] [cursor=pointer]: Show Details
+    - separator [ref=f65e141]
+  - main [ref=f65e142]:
+    - generic [ref=f65e143]:
+      - generic [ref=f65e144]:
+        - text: "[2026-07-28T15:34:11.931398+08:00] SYSTEM DEBUG: (oci8): select dom_name, dom_title, dom_color, dom_icon, DOM_CAT from kbdomain where dom_visible='Y' order by dom_order (0.0008)"
+        - generic [ref=f65e145] [cursor=pointer]: Show Details
+        - separator [ref=f65e146]
+      - generic [ref=f65e147]:
+        - text: "[2026-07-28T15:34:11.932650+08:00] SYSTEM DEBUG: (oci8): select * from kbsubdomain where SDOM_VISIBLE='Y' order by SDOM_DOM_NAME, SDOM_ORDER (0.0005)"
+        - generic [ref=f65e148] [cursor=pointer]: Show Details
+        - separator [ref=f65e149]
+      - generic [ref=f65e150]:
+        - text: "[2026-07-28T15:34:11.996333+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM user_tables WHERE table_name = :0 [ (0=>'KBCONTRACT_SEQ') ] (0.0019)"
+        - generic [ref=f65e151] [cursor=pointer]: Show Details
+        - separator [ref=f65e152]
+      - generic [ref=f65e153]:
+        - text: "[2026-07-28T15:34:11.999823+08:00] SYSTEM DEBUG: (oci8): SELECT TAB_SEQ, TAB_PAGE, TAB_NAME, TAB_CODE FROM KBCASETABS WHERE TAB_MENU = 'NEWAPP' AND TAB_VISIBLE = 'Y' ORDER BY TAB_SEQ (0.0016)"
+        - generic [ref=f65e154] [cursor=pointer]: Show Details
+        - separator [ref=f65e155]
+      - generic [ref=f65e156]:
+        - text: "[2026-07-28T15:34:12.007584+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0008)"
+        - generic [ref=f65e157] [cursor=pointer]: Show Details
+        - separator [ref=f65e158]
+      - generic [ref=f65e159]:
+        - text: "[2026-07-28T15:34:12.008534+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+        - generic [ref=f65e160] [cursor=pointer]: Show Details
+        - separator [ref=f65e161]
+      - generic [ref=f65e162]:
+        - text: "[2026-07-28T15:34:12.009498+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0005)"
+        - generic [ref=f65e163] [cursor=pointer]: Show Details
+        - separator [ref=f65e164]
+      - generic [ref=f65e165]:
+        - text: "[2026-07-28T15:34:12.013120+08:00] SYSTEM DEBUG: (oci8): SELECT JENISNASABAH FROM JAPPCREATION WHERE AC_USERID = :0 AND AC_ISACTIVE = 'Y' [ (0=>'10047641') ] (0.0017)"
+        - generic [ref=f65e166] [cursor=pointer]: Show Details
+        - separator [ref=f65e167]
+      - generic [ref=f65e168]:
+        - text: "[2026-07-28T15:34:12.013900+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0005)"
+        - generic [ref=f65e169] [cursor=pointer]: Show Details
+        - separator [ref=f65e170]
+      - generic [ref=f65e171]:
+        - text: "[2026-07-28T15:34:12.014508+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+        - generic [ref=f65e172] [cursor=pointer]: Show Details
+        - separator [ref=f65e173]
+      - generic [ref=f65e174]:
+        - text: "[2026-07-28T15:34:12.015111+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0004)"
+        - generic [ref=f65e175] [cursor=pointer]: Show Details
+        - separator [ref=f65e176]
+      - generic [ref=f65e177]:
+        - text: "[2026-07-28T15:34:12.016048+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0004)"
+        - generic [ref=f65e178] [cursor=pointer]: Show Details
+        - separator [ref=f65e179]
+      - generic [ref=f65e180]:
+        - text: "[2026-07-28T15:34:12.019644+08:00] SYSTEM DEBUG: (oci8): SELECT * FROM kbcasetabs WHERE tab_visible = 'Y' AND tab_menu = :0 AND tab_ba IN (:1, 'ALL') ORDER BY TAB_SEQ [ (0=>'NEWAPP') (1=>'LOAN') ] (0.0011)"
+        - generic [ref=f65e181] [cursor=pointer]: Show Details
+        - separator [ref=f65e182]
+      - generic [ref=f65e183]:
+        - text: "[2026-07-28T15:34:12.022150+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'MINT sid=kvjv89tiivkig4hs5nd49vqpmd file=_NW_APP_TYPE.tab.imp.php cid= ro=0') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/NewApp/index.php?_in_=1') (5=>'/los/z/NewApp/?_in_=1') ] (0.0023)"
+        - generic [ref=f65e184] [cursor=pointer]: Show Details
+        - separator [ref=f65e185]
+      - generic [ref=f65e186]:
+        - text: "[2026-07-28T15:34:12.023655+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'MINT sid=kvjv89tiivkig4hs5nd49vqpmd file=_ICR.tab.imp.php cid= ro=0') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/NewApp/index.php?_in_=1') (5=>'/los/z/NewApp/?_in_=1') ] (0.0013)"
+        - generic [ref=f65e187] [cursor=pointer]: Show Details
+        - separator [ref=f65e188]
+      - generic [ref=f65e189]:
+        - text: "[2026-07-28T15:34:12.025092+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'MINT sid=kvjv89tiivkig4hs5nd49vqpmd file=_PRDK.stab.imp.php cid= ro=0') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/NewApp/index.php?_in_=1') (5=>'/los/z/NewApp/?_in_=1') ] (0.0013)"
+        - generic [ref=f65e190] [cursor=pointer]: Show Details
+        - separator [ref=f65e191]
+      - generic [ref=f65e192]:
+        - text: "[2026-07-28T15:34:12.025914+08:00] SYSTEM DEBUG: (oci8): SELECT * FROM kbsubtabs WHERE st_menu = :0 AND st_visible='Y' order by ST_SEQ [ (0=>'NEWAPP') ] (0.0007)"
+        - generic [ref=f65e193] [cursor=pointer]: Show Details
+        - separator [ref=f65e194]
+      - generic [ref=f65e195]:
+        - generic [ref=f65e196]:
+          - generic [ref=f65e197] [cursor=pointer]: New Application Type
+          - generic [ref=f65e198] [cursor=pointer]: ICR
+          - generic [ref=f65e199] [cursor=pointer]: Product
+        - iframe [active] [ref=f65e205]:
+          - generic [active] [ref=f66e1]:
+            - generic [ref=f66e2]:
+              - text: "[2026-07-28T15:34:12.549473+08:00] SYSTEM DEBUG: (oci8): insert into LENS_LOGURL (USERID,URL,REMOTE_IP, SESSION_ID,CREATED_DATE,SERVER_IP) values (:0,:1,:2,:3,TO_DATE('2026-07-28 15:34:12','RRRR-MM-DD, HH24:MI:SS'),:4) [ (0=>'10047641') (1=>'/los/z/NewApp/_NW_APP_TYPE.tab.imp.php?readonly=0&id=undefined&h=1785224052.fe51c41f35f7397a54de9f6ade4c90a496e1c9287cb7f2fb9112b70430aa11eb&reset=1&') (2=>'127.0.0.6') (3=>'kvjv89tiivkig4hs5nd49vqpmd0.54682700 1785224052') (4=>'borneo-dev-apps-ocp.adira.co.id') ] (0.0024)"
+              - generic [ref=f66e3] [cursor=pointer]: Show Details
+              - separator [ref=f66e4]
+            - generic [ref=f66e5]:
+              - text: "[2026-07-28T15:34:12.550228+08:00] SYSTEM DEBUG: (oci8): begin SESSIONS.set_userid(:0); end; [ (0=>'10047641') ] (0.0006)"
+              - generic [ref=f66e6] [cursor=pointer]: Show Details
+              - separator [ref=f66e7]
+            - generic [ref=f66e8]:
+              - text: "[2026-07-28T15:34:12.557129+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.003)"
+              - generic [ref=f66e9] [cursor=pointer]: Show Details
+              - separator [ref=f66e10]
+            - generic [ref=f66e11]: "(COMP)UIComp in /app/www/html/los/component/UIComp/src/UIComp.php on line 630 says:'Resource include error for jphplensDate of type js: Resource not found!'"
+            - generic [ref=f66e12]:
+              - text: "[2026-07-28T15:34:12.564735+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'sid=kvjv89tiivkig4hs5nd49vqpmd file=_NW_APP_TYPE.tab.imp.php h=Y grant=Y cid= ro=0') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/NewApp/_NW_APP_TYPE.tab.imp.php?readonly=0&id=undefined&h=1785224052.fe51c41f35f7397a54de9f6ade4c90a496e1c9287cb7f2fb9112b70430aa11eb&reset=1') (5=>'/los/z/NewApp/_NW_APP_TYPE.tab.imp.php?readonly=0&id=undefined&h=1785224052.fe51c41f35f7397a54de9f6ade4c90a496e1c9287cb7f2fb9112b70430aa11eb&reset=1&') ] (0.0017)"
+              - generic [ref=f66e13] [cursor=pointer]: Show Details
+              - separator [ref=f66e14]
+            - generic [ref=f66e15]:
+              - text: "[2026-07-28T15:34:12.567307+08:00] SYSTEM DEBUG: (oci8): begin insertlenslog(:0,:1,:2,:3,:4,:5); end; [ (0=>'SET-GRANT sid=kvjv89tiivkig4hs5nd49vqpmd file=_NW_APP_TYPE.tab.imp.php') (1=>'ICONTAB_DBG') (2=>' ') (3=>'3') (4=>'borneo-dev-apps-ocp.adira.co.id from 127.0.0.6://los/z/NewApp/_NW_APP_TYPE.tab.imp.php?readonly=0&id=undefined&h=1785224052.fe51c41f35f7397a54de9f6ade4c90a496e1c9287cb7f2fb9112b70430aa11eb&reset=1') (5=>'/los/z/NewApp/_NW_APP_TYPE.tab.imp.php?readonly=0&id=undefined&h=1785224052.fe51c41f35f7397a54de9f6ade4c90a496e1c9287cb7f2fb9112b70430aa11eb&reset=1&') ] (0.0023)"
+              - generic [ref=f66e16] [cursor=pointer]: Show Details
+              - separator [ref=f66e17]
+            - generic [ref=f66e18]:
+              - text: "[2026-07-28T15:34:12.570539+08:00] SYSTEM DEBUG: (oci8): select * from JAPPCREATION where AC_USERID = :0 and ac_isactive = 'Y' [ (0=>'10047641') ] (0.0028)"
+              - generic [ref=f66e19] [cursor=pointer]: Show Details
+              - separator [ref=f66e20]
+            - generic [ref=f66e21]:
+              - text: "[2026-07-28T15:34:12.632722+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM user_tables WHERE table_name = :0 [ (0=>'KBCONTRACT_SEQ') ] (0.0024)"
+              - generic [ref=f66e22] [cursor=pointer]: Show Details
+              - separator [ref=f66e23]
+            - generic [ref=f66e24]:
+              - text: "[2026-07-28T15:34:12.635907+08:00] SYSTEM DEBUG: (oci8): SELECT TAB_SEQ, TAB_PAGE, TAB_NAME, TAB_CODE FROM KBCASETABS WHERE TAB_MENU = 'NEWAPP' AND TAB_VISIBLE = 'Y' ORDER BY TAB_SEQ (0.0012)"
+              - generic [ref=f66e25] [cursor=pointer]: Show Details
+              - separator [ref=f66e26]
+            - generic [ref=f66e27]:
+              - text: "[2026-07-28T15:34:12.644418+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0008)"
+              - generic [ref=f66e28] [cursor=pointer]: Show Details
+              - separator [ref=f66e29]
+            - generic [ref=f66e30]:
+              - text: "[2026-07-28T15:34:12.645600+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0005)"
+              - generic [ref=f66e31] [cursor=pointer]: Show Details
+              - separator [ref=f66e32]
+            - generic [ref=f66e33]:
+              - text: "[2026-07-28T15:34:12.646826+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0005)"
+              - generic [ref=f66e34] [cursor=pointer]: Show Details
+              - separator [ref=f66e35]
+            - generic [ref=f66e36]:
+              - text: "[2026-07-28T15:34:12.651475+08:00] SYSTEM DEBUG: (oci8): SELECT JENISNASABAH FROM JAPPCREATION WHERE AC_USERID = :0 AND AC_ISACTIVE = 'Y' [ (0=>'10047641') ] (0.0018)"
+              - generic [ref=f66e37] [cursor=pointer]: Show Details
+              - separator [ref=f66e38]
+            - generic [ref=f66e39]:
+              - text: "[2026-07-28T15:34:12.652232+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0004)"
+              - generic [ref=f66e40] [cursor=pointer]: Show Details
+              - separator [ref=f66e41]
+            - generic [ref=f66e42]:
+              - text: "[2026-07-28T15:34:12.652821+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRDedup') ] (0.0004)"
+              - generic [ref=f66e43] [cursor=pointer]: Show Details
+              - separator [ref=f66e44]
+            - generic [ref=f66e45]:
+              - text: "[2026-07-28T15:34:12.653794+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'GRPrecustomer') ] (0.0007)"
+              - generic [ref=f66e46] [cursor=pointer]: Show Details
+              - separator [ref=f66e47]
+            - generic [ref=f66e48]:
+              - text: "[2026-07-28T15:34:12.654953+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM KBCONNECTOR_DET WHERE CONN_CODE = :0 [ (0=>'OneCore') ] (0.0005)"
+              - generic [ref=f66e49] [cursor=pointer]: Show Details
+              - separator [ref=f66e50]
+            - generic [ref=f66e51]:
+              - text: "[2026-07-28T15:34:12.660540+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) FROM JAPPCREATION WHERE AC_USERID = :0 AND AC_ISACTIVE = 'Y' [ (0=>'10047641') ] (0.0017)"
+              - generic [ref=f66e52] [cursor=pointer]: Show Details
+              - separator [ref=f66e53]
+            - generic [ref=f66e54]:
+              - text: "[2026-07-28T15:34:12.667589+08:00] SYSTEM DEBUG: (oci8): Select DEF_VAL from JDEFAULTS where DEF_KEY = :0 and DEF_USER = :1 [ (0=>'DEBUGLEVEL') (1=>'*SYSTEM') ] (0.0024)"
+              - generic [ref=f66e55] [cursor=pointer]: Show Details
+              - separator [ref=f66e56]
+            - generic [ref=f66e57]:
+              - text: "[2026-07-28T15:34:12.668934+08:00] SYSTEM DEBUG: (oci8): SELECT KL_CODE, KL_DESC, KL_CAT1 FROM KBLOOKUP WHERE KL_KEY = 'APP_TYPE' AND KL_VISIBLE = 'Y' ORDER BY KL_SEQ (0.0009)"
+              - generic [ref=f66e58] [cursor=pointer]: Show Details
+              - separator [ref=f66e59]
+            - generic [ref=f66e60]:
+              - text: "[2026-07-28T15:34:12.670483+08:00] SYSTEM DEBUG: GET ( [readonly] => 0 [id] => undefined [h] => 1785224052.fe51c41f35f7397a54de9f6ade4c90a496e1c9287cb7f2fb9112b70430aa11eb [reset] => 1 ) State: VIEW, id=createApplicationCustTypeDEFAULT, debug=1 (phpLens: 9.15.5 d: 0.02 adodb: 5.5)"
+              - generic [ref=f66e61] [cursor=pointer]: Show Details
+              - separator [ref=f66e62]
+            - generic [ref=f66e63]:
+              - text: "[2026-07-28T15:34:12.673836+08:00] SYSTEM DEBUG: (oci8): select * from (SELECT /*+FIRST_ROWs *//* lensid(createApplicationCustTypeDEFAULT) /los/z/NewApp/_NW_APP_TYPE.tab.imp.php */ * FROM JAPPCREATION WHERE AC_USERID = '10047641' AND AC_ISACTIVE = 'Y') where rownum <= 11 (0.0032)"
+              - generic [ref=f66e64] [cursor=pointer]: Show Details
+              - separator [ref=f66e65]
+            - generic [ref=f66e66]:
+              - generic [ref=f66e67]:
+                - text: "[2026-07-28T15:34:12.688666+08:00] SYSTEM DEBUG: LookupLens for JENISIDENTITAS: SELECT KL_CAT1, KL_CAT1 FROM KBLOOKUP WHERE KL_KEY = 'CIF_GROUP' AND KL_VISIBLE = 'Y' AND KL_CAT2 = 'Y' AND KL_CODE = null (cached) (0) 0.004s"
+                - generic [ref=f66e68] [cursor=pointer]: Show Details
+                - separator [ref=f66e69]
+              - generic [ref=f66e70]:
+                - text: "[2026-07-28T15:34:12.691982+08:00] SYSTEM DEBUG: LookupLens for JENISNASABAH: select kl_code, kl_desc from kblookup where kl_key = 'CIF_GROUP' and kl_visible = 'Y' and kl_cat2 = 'Y' order by kl_seq asc (cached) (2) 0.0011s"
+                - generic [ref=f66e71] [cursor=pointer]: Show Details
+                - separator [ref=f66e72]
+              - table [ref=f66e76]:
+                - rowgroup [ref=f66e77]:
+                  - row [ref=f66e78]:
+                    - cell [ref=f66e79]
+                  - row [ref=f66e82]:
+                    - cell "Pilih Jenis Kredit" [ref=f66e83]
+                  - row [ref=f66e85]:
+                    - cell "Jenis Kredit* *" [ref=f66e86]
+                    - cell [ref=f66e87]:
+                      - combobox [ref=f66e90]:
+                        - textbox
+                        - text: 
+                  - row [ref=f66e91]:
+                    - cell "Pilih Jenis Nasabah" [ref=f66e92]
+                  - row [ref=f66e94]:
+                    - cell "Jenis Nasabah* *" [ref=f66e95]
+                    - cell "INDIVIDU LEMBAGA" [ref=f66e96]:
+                      - generic [ref=f66e98]:
+                        - generic [ref=f66e99] [cursor=pointer]: INDIVIDU
+                        - generic [ref=f66e101] [cursor=pointer]: LEMBAGA
+                  - row [ref=f66e103]:
+                    - cell [ref=f66e104]:
+                      - button "Save" [ref=f66e106] [cursor=pointer]
+            - generic [ref=f66e107]:
+              - text: "[2026-07-28T15:34:12.700925+08:00] SYSTEM DEBUG: Applet: createApplicationCustTypeDEFAULT SQL:0.0128 secs Rendering:0.0268 secs Total:0.0397 secs"
+              - generic [ref=f66e108] [cursor=pointer]: Show Details
+              - separator [ref=f66e109]
+            - paragraph [ref=f66e110]:
+              - generic [ref=f66e111]: "0.312"
+      - generic [ref=f65e206]:
+        - text: "[2026-07-28T15:34:12.026918+08:00] SYSTEM DEBUG: (oci8): select def_key, def_val from jdefaults where def_user= 'APPVARS' (0.0005)"
+        - generic [ref=f65e207] [cursor=pointer]: Show Details
+        - separator [ref=f65e208]
+      - generic [ref=f65e209]:
+        - text: "[2026-07-28T15:34:12.029863+08:00] SYSTEM DEBUG: (oci8): select SYSDATE from dual (0.0004)"
+        - generic [ref=f65e210] [cursor=pointer]: Show Details
+        - separator [ref=f65e211]
+      - generic [ref=f65e212]:
+        - text: "[2026-07-28T15:34:12.032942+08:00] SYSTEM DEBUG: (oci8): SELECT COUNT(*) AS cnt FROM adodb_sessions2 WHERE sesskey = :0 [ (0=>'kvjv89tiivkig4hs5nd49vqpmd') ] (0.0007)"
+        - generic [ref=f65e213] [cursor=pointer]: Show Details
+        - separator [ref=f65e214]
+      - generic [ref=f65e215]:
+        - text: "[2026-07-28T15:34:12.034499+08:00] SYSTEM DEBUG: (oci8): UPDATE adodb_sessions2 SET expiry=(SYSDATE+0.041666666666667), sessdata=empty_clob(), expireref= :0,modified='2026-07-28 14:26:37' WHERE modified <= '2026-07-28 14:26:37' and sesskey = :1 [ (0=>'10047641') (1=>'kvjv89tiivkig4hs5nd49vqpmd') ] (0.0014)"
+        - generic [ref=f65e216] [cursor=pointer]: Show Details
+        - separator [ref=f65e217]
+      - generic [ref=f65e218]:
+        - text: "[2026-07-28T15:34:12.035049+08:00] SYSTEM DEBUG: (oci8): ALTER SESSION SET CURSOR_SHARING=EXACT (0.0004)"
+        - generic [ref=f65e219] [cursor=pointer]: Show Details
+        - separator [ref=f65e220]
+      - generic [ref=f65e221]:
+        - text: "[2026-07-28T15:34:12.036167+08:00] SYSTEM DEBUG: (oci8): UPDATE adodb_sessions2 set sessdata=EMPTY_CLOB() WHERE sesskey='kvjv89tiivkig4hs5nd49vqpmd' RETURNING sessdata INTO :blob [ (blob=>'Array') ] (0.0009)"
+        - generic [ref=f65e222] [cursor=pointer]: Show Details
+        - separator [ref=f65e223]
+      - generic [ref=f65e224]:
+        - text: "[2026-07-28T15:34:12.072832+08:00] SYSTEM DEBUG: (oci8): ALTER SESSION SET CURSOR_SHARING=FORCE (0.0031)"
+        - generic [ref=f65e225] [cursor=pointer]: Show Details
+        - separator [ref=f65e226]
+      - generic [ref=f65e227]:
+        - text: "[2026-07-28T15:34:12.076784+08:00] SYSTEM DEBUG: Smart Commit occurred"
+        - generic [ref=f65e228] [cursor=pointer]: Show Details
+        - separator [ref=f65e229]
+      - paragraph [ref=f65e230]:
+        - generic [ref=f65e231]: "0.293"

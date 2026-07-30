@@ -1,0 +1,19 @@
+[
+  {
+    "jenisKredit": "Commercial",
+    "jenisNasabah": "INDIVIDU",
+    "ktpFile": "ktp_male_upgraded.jpg",
+    "nama": "HERU WIJAYA",
+    "nomorKontak": "08234567891",
+    "jenisPembiayaan": "SYARIAH",
+    "produk": "KPM PRIMA - SYARIAH - MOBIL - MOBIL BARU - JUAL BELI - MURABAHAH PENDAPATAN TETAP",
+    "pisahHarta": "Tidak",
+    "spouse": {
+      "nama": "SRI WAHYUNI",
+      "ktpFile": "KTP Resi Gusmarita 2.png",
+      "jenisKelamin": "Perempuan",
+      "nomorKontak": "08123456789",
+      "jenisKontak": "GSM"
+    }
+  }
+]

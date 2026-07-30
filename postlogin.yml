@@ -1,0 +1,51 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - generic [ref=f4e5]:
+        - link "Juris Single Sign-On" [ref=f4e6] [cursor=pointer]:
+          - /url: /jsso/
+        - link [ref=f4e11] [cursor=pointer]:
+          - /url: /jsso/
+      - generic [ref=f4e13]:
+        - generic [ref=f4e17]:
+          - generic [ref=f4e18]: Organization
+          - generic [ref=f4e19]: SO D - 58091
+        - button "Navigate to" [ref=f4e21] [cursor=pointer]
+        - generic [ref=f4e23] [cursor=pointer]:
+          - generic [ref=f4e24]:
+            - generic [ref=f4e25]: AI
+            - generic [ref=f4e26]:
+              - generic [ref=f4e27]: Andi Irawan
+              - generic [ref=f4e28]: SO D
+          - text: 
+  - navigation:
+    - list [ref=f4e30]:
+      - listitem
+    - list [ref=f4e34]:
+      - listitem [ref=f4e35]:
+        - generic [ref=f4e36] [cursor=pointer]: Collapse navigation
+  - heading "(Uninitialised Slideover)" [level=2] [ref=f4e42]
+  - text: 
+  - main [ref=f4e45]:
+    - generic [ref=f4e46]:
+      - region "Applications" [ref=f4e47]:
+        - generic [ref=f4e48]:
+          - heading "Choose an application" [level=2] [ref=f4e49]
+          - paragraph [ref=f4e50]: Select where you'd like to go.
+        - list [ref=f4e51]:
+          - listitem [ref=f4e52]:
+            - link "A JOMGo Hub JOMGo Hub application access" [ref=f4e53] [cursor=pointer]:
+              - /url: https://borneo-dev-apps-ocp.adira.co.id/los-mobile/z/Home/index.php?in=1
+              - generic [ref=f4e54]: A
+              - generic [ref=f4e55]:
+                - generic [ref=f4e56]: JOMGo Hub
+                - generic [ref=f4e57]: JOMGo Hub application access
+          - listitem [ref=f4e58]:
+            - link "A Loan Origination System Borneo LOS" [ref=f4e59] [cursor=pointer]:
+              - /url: https://borneo-dev-apps-ocp.adira.co.id/los
+              - generic [ref=f4e60]: A
+              - generic [ref=f4e61]:
+                - generic [ref=f4e62]: Loan Origination System
+                - generic [ref=f4e63]: Borneo LOS
+      - paragraph [ref=f4e64]:
+        - generic [ref=f4e65]: "0.367"

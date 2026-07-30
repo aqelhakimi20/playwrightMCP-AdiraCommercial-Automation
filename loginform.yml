@@ -1,0 +1,34 @@
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - heading [level=1] [ref=f2e5]: Adira Unified Login System
+    - paragraph [ref=f2e6]: Akses aman ke semua layanan digital Adira Finance dengan satu akun terintegrasi.
+    - generic [ref=f2e7]:
+      - generic [ref=f2e9]:
+        - strong [ref=f2e10]: Enterprise Security
+        - generic [ref=f2e11]: Perlindungan untuk data kamu
+      - generic [ref=f2e13]:
+        - strong [ref=f2e14]: Single Sign-On
+        - generic [ref=f2e15]: Satu akun untuk semua layanan
+    - contentinfo [ref=f2e16]: © 2026 Adira Finance. All rights reserved.
+  - generic [ref=f2e18]:
+    - heading "Selamat Datang Kembali" [level=2] [ref=f2e19]
+    - paragraph [ref=f2e20]: Masuk untuk melanjutkan ke dashboard kamu
+    - generic [ref=f2e21]:
+      - generic [ref=f2e22]:
+        - generic [ref=f2e23]: Username
+        - textbox "Username" [ref=f2e24]:
+          - /placeholder: Masukkan username kamu
+          - text: "10047641"
+      - generic [ref=f2e25]:
+        - generic [ref=f2e26]: Password
+        - textbox "Password" [active] [ref=f2e27]:
+          - /placeholder: Masukkan password kamu
+          - text: PasswordDefault123!
+      - link "Lupa password?" [ref=f2e29] [cursor=pointer]:
+        - /url: /realms/dev-internal/login-actions/reset-credentials?client_id=jsso-internal&tab_id=_zwaYbVgbVY&client_data=eyJydSI6Imh0dHBzOi8vYm9ybmVvLWRldi1hcHBzLW9jcC5hZGlyYS5jby5pZC9qc3NvL2FwaS9wdWJsaWMvb3BlbmlkL2F1dGhvcml6ZS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoiNDNiZjYxZTVlMTViM2YwNGFjMTI2ZWZhYzg0YmQ3NWUifQ
+      - button "Masuk →" [ref=f2e30] [cursor=pointer]
+    - generic [ref=f2e31]:
+      - text: Butuh bantuan?
+      - link "Hubungi IT Support" [ref=f2e32] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=f2e33]: 🔒 Protected with enterprise-grade security

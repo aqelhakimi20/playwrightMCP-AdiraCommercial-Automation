@@ -1,0 +1,13 @@
+{
+  "app": "los",
+  "tenants": {
+    "external": "extl",
+    "internal": "intl"
+  },
+  "expected": {
+    "tenantSelectionTitle": "Select your tenant",
+    "ssoLoginTitle": "ADIRA SSO",
+    "losHomeTitle": "Juris (Home)",
+    "welcomeHeading": "Welcome back to Origination."
+  }
+}
